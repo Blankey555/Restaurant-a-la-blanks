@@ -92,6 +92,8 @@ export default (() => {
         <link rel="icon" href={iconPath} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
+        <script src={joinSegments(baseDir, "static/recipe-serving.js")} defer />
+        {fileData.slug?.toLowerCase().startsWith("recipes/") && <meta name="recipe-yield" content={String(fileData.frontmatter?.yield ?? "")} />}
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js
