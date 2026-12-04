@@ -39,25 +39,26 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - Peel and cube 4 lb Yukon Gold potatoes
+- Peel and cube 4 lb Yukon Gold potatoes
 steps:
-  op: "well of butter, chives, flaky salt; serve"
+  op: well of butter, chives, flaky salt; serve
   of:
-    - op: "fold in; season"
+  - op: fold in; season
+    of:
+    - op: rice or mash
       of:
-        - op: "rice or mash"
-          of:
-            - op: "boil in salted water 20 min; drain; dry over low heat"
-              of: ["4 lb Yukon Gold potatoes, cubed"]
-        - op: "simmer 20 to 30 min on lowest heat; strain; keep warm"
-          of:
-            - 1 cup heavy cream
-            - 1 stick unsalted butter, cubed
-            - 4 cloves garlic, smashed + 2 shallots, halved
-            - thyme, rosemary, whole chives
-            - 1 tsp salt + 1/2 tsp white pepper
-        - "optional: 1/2 cup Greek yogurt"
-        - "optional: 1 cup Gruyère, cheddar, or Parmesan"
+      - op: boil in salted water 20 min; drain; dry over low heat
+        of:
+        - 4 lb Yukon Gold potatoes, cubed
+    - op: simmer 20 to 30 min on lowest heat; strain; keep warm
+      of:
+      - 1 cup heavy cream
+      - 1 stick unsalted butter, cubed
+      - 4 cloves garlic, smashed + 2 shallots, halved
+      - thyme, rosemary, whole chives
+      - 1 tsp salt + 1/2 tsp white pepper
+    - 'optional: 1/2 cup Greek yogurt'
+    - 'optional: 1 cup Gruyère, cheddar, or Parmesan'
 %%
 
 <table class="recipe-grid">
@@ -106,7 +107,7 @@ steps:
 ## Notes
 - Yukon Golds produce a naturally buttery, creamy mash. Russets are fluffier and absorb more cream and butter. Both work well.
 - Drying the potatoes out over heat after draining is an important step. Excess moisture makes the mash watery regardless of how much butter you add.
-- Always add warm cream and butter to the potatoes, never cold. Cold dairy tightens the starch and produces a gluey texture.
+- Warm cream and butter are preferred here because they fold in easily and keep the potatoes warm. Cold dairy does not inevitably make mashed potatoes gluey.
 - The herb simmer is the defining step. Do not rush it. The longer the aromatics steep, the more fragrant the final mash.
 - Greek yogurt is optional but recommended. It cuts through the richness and keeps the mash from being one-dimensional.
 - For cheese mashed potatoes, Gruyère adds nuttiness, sharp cheddar adds bite, and Parmesan adds salt and umami. A combination of two works well.

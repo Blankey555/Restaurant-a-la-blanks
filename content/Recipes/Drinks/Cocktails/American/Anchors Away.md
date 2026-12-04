@@ -12,24 +12,24 @@ difficulty: easy
 
 %%recipe-grid-spec
 steps:
-  op: "strain into an ice-filled highball; top with 1/3 cup club soda; garnish with cucumber ribbons"
+  op: strain into an ice-filled highball; top with 1/3 cup club soda; garnish with cucumber ribbons
   of:
-    - op: "shake vigorously with ice until well chilled"
+  - op: shake vigorously with ice until well chilled
+    of:
+    - op: muddle in the shaker
       of:
-        - op: "muddle in the shaker"
-          of:
-            - "3 Persian cucumber slices, 1/4 inch thick"
-        - "1.5 oz vodka + 1/2 oz fresh lime juice"
-        - op: "steep tea in 170°F water 3 min; strain; dissolve sugar 1 min; cool 20 min (use 2.5 tbsp, keep the rest)"
-          of:
-            - "1/3 cup water + 1/4 cup loose-leaf jasmine tea"
-            - 1/4 cup granulated sugar
+      - 3 Persian cucumber slices, 1/4 inch thick
+    - 1.5 oz vodka + 1/2 oz fresh lime juice
+    - op: steep tea in 170°F water 3 min; strain; dissolve sugar 1 min; cool 20 min; per drink use 1/2 US fluid ounce (1 tablespoon) for less sweet or 1 1/4 US fluid ounces (2 1/2 tablespoons) for sweeter; reserve remaining syrup
+      of:
+      - 1/3 cup water + 1/4 cup loose-leaf jasmine tea
+      - 1/4 cup granulated sugar
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-ing">3 Persian cucumber slices, 1/4 inch thick</td><td class="rg-op">muddle in the shaker</td><td rowspan="4" class="rg-op">shake vigorously with ice until well chilled</td><td rowspan="4" class="rg-op">strain into an ice-filled highball; top with 1/3 cup club soda; garnish with cucumber ribbons</td></tr>
   <tr><td colspan="2" class="rg-ing">1.5 oz vodka + 1/2 oz fresh lime juice</td></tr>
-  <tr><td class="rg-ing">1/3 cup water + 1/4 cup loose-leaf jasmine tea</td><td rowspan="2" class="rg-op">steep tea in 170°F water 3 min; strain; dissolve sugar 1 min; cool 20 min (use 2.5 tbsp, keep the rest)</td></tr>
+  <tr><td class="rg-ing">1/3 cup water + 1/4 cup loose-leaf jasmine tea</td><td rowspan="2" class="rg-op">steep tea in 170°F water 3 min; strain; dissolve sugar 1 min; cool 20 min; per drink use 1/2 US fluid ounce (1 tablespoon) for less sweet or 1 1/4 US fluid ounces (2 1/2 tablespoons) for sweeter; reserve remaining syrup</td></tr>
   <tr><td class="rg-ing">1/4 cup granulated sugar</td></tr>
 </table>
 
@@ -39,7 +39,7 @@ steps:
 - 1/4 cup loose-leaf jasmine tea (such as Harney & Sons)
 - 1/4 cup granulated sugar
 - 3 Persian cucumber slices (about 1/4 inch thick), plus cucumber ribbons for garnish
-- 1/2 ounce Jasmine Tea Syrup
+- Jasmine tea syrup per drink: 1/2 US fluid ounce (1 tablespoon) for less sweet, or 1 1/4 US fluid ounces (2 1/2 tablespoons) for sweeter
 - 1 1/2 ounces vodka (such as Absolut)
 - 1/2 ounce fresh lime juice
 - 1/3 cup club soda
@@ -55,7 +55,7 @@ steps:
 
 ### Make Anchors Away Cocktail
 1. Muddle cucumber slices in a cocktail shaker.
-2. Add vodka, lime juice, and 2 1/2 tablespoons jasmine tea syrup. (Reserve remaining syrup for another use.)
+2. Add vodka, lime juice, and your preferred amount of jasmine tea syrup: 1/2 US fluid ounce (1 tablespoon) for less sweet, or 1 1/4 US fluid ounces (2 1/2 tablespoons) for sweeter. Reserve the remaining syrup for another use.
 3. Fill shaker with ice; cover with lid, and shake vigorously until well chilled.
 4. Strain cocktail into an ice-filled highball glass.
 5. Top with club soda.
@@ -64,4 +64,4 @@ steps:
 ## Notes
 
 - The syrup batch makes far more than one drink; Food & Wine suggests the leftover over vanilla ice cream or pound cake, or in other cocktails.
-- The source is internally inconsistent: the ingredient list says 1/2 ounce syrup, the method says 2 1/2 tablespoons (1 1/4 ounces). Start at 1/2 ounce and adjust to taste.
+- The source is internally inconsistent: its ingredient list says 1/2 ounce syrup, while its method says 2 1/2 tablespoons (1 1/4 US fluid ounces). Both are retained here as labeled sweetness options. Start with the less-sweet amount and increase toward the sweeter amount to taste.

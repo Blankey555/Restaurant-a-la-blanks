@@ -1,5 +1,5 @@
 ---
-tags: [thai, southeast-asian, wrap, party, no-cook, seafood, spicy, tested]
+tags: [thai, southeast-asian, wrap, party, seafood, spicy, tested]
 prep_time: 45 min
 difficulty: medium
 ---
@@ -7,40 +7,40 @@ difficulty: medium
 
 %%recipe-grid-spec
 steps:
-  op: "arrange components on a platter with sauce in a central bowl; fold a leaf into a cone, fill, top with sauce, eat in one bite"
+  op: arrange components, including reserved toasted coconut, on a platter with sauce in a central bowl; fold a leaf into a cone, fill, top with sauce, eat in one bite
   of:
-    - op: cool completely, then stir together
+  - op: cool completely, then stir together
+    of:
+    - op: bring to a boil, then simmer about 3 min until reduced to about 1 cup
       of:
-        - op: bring to a boil, then simmer about 3 min until reduced to about 1 cup
+      - op: process to a smooth paste
+        of:
+        - op: toast until fragrant and shallots look dry, about 5 min
           of:
-            - op: process to a smooth paste
-              of:
-                - op: toast until fragrant and shallots look dry, about 5 min
-                  of:
-                    - 1 stalk lemongrass, white bulb only, thinly sliced
-                    - 1 small shallot, sliced
-                    - 2 slices galangal, coarsely chopped
-                    - 2 tbsp fresh ginger, peeled and chopped
-                - 1 tbsp dried shrimp, soaked 15 min and drained
-                - 1 tbsp Thai shrimp paste
-            - "1/2 cup palm sugar plus 1/3 cup dark brown sugar"
-            - 1 tbsp fish sauce
-            - "1/4 cup water"
-        - op: "toast in a dry skillet until golden, 2 to 3 min; 2 tbsp into the sauce, rest for the platter"
-          of:
-            - "1/2 cup plus 2 tbsp unsweetened dried coconut flakes"
-        - 2 tbsp roasted peanuts, finely chopped
-    - 20 to 30 cha-phlu leaves
-    - "1 lime, 1/4-inch dice, skin on"
-    - "3-inch piece fresh ginger, peeled, 1/4-inch dice"
-    - "2 shallots, 1/4-inch dice"
-    - "1/2 cup roasted peanuts"
-    - 5 bird's eye chilies, sliced thin
-    - "1/3 cup dried shrimp"
+          - 1 stalk lemongrass, white bulb only, thinly sliced
+          - 1 small shallot, sliced
+          - 2 slices galangal, coarsely chopped
+          - 2 tbsp fresh ginger, peeled and chopped
+        - 1 tbsp dried shrimp, soaked 15 min and drained
+        - 1 tbsp Thai shrimp paste
+      - 1/2 cup palm sugar plus 1/3 cup dark brown sugar
+      - 1 tbsp fish sauce
+      - 1/4 cup water
+    - op: toast in a dry skillet until golden, 2 to 3 min; 2 tbsp into the sauce, rest for the platter
+      of:
+      - 1/2 cup plus 2 tbsp unsweetened dried coconut flakes
+    - 2 tbsp roasted peanuts, finely chopped
+  - 20 to 30 cha-phlu leaves
+  - 1 lime, 1/4-inch dice, skin on
+  - 3-inch piece fresh ginger, peeled, 1/4-inch dice
+  - 2 shallots, 1/4-inch dice
+  - 1/2 cup roasted peanuts
+  - 5 bird's eye chilies, sliced thin
+  - 1/3 cup dried shrimp
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">1 stalk lemongrass, white bulb only, thinly sliced</td><td rowspan="4" class="rg-op">toast until fragrant and shallots look dry, about 5 min</td><td rowspan="6" class="rg-op">process to a smooth paste</td><td rowspan="9" class="rg-op">bring to a boil, then simmer about 3 min until reduced to about 1 cup</td><td rowspan="11" class="rg-op">cool completely, then stir together</td><td rowspan="18" class="rg-op">arrange components on a platter with sauce in a central bowl; fold a leaf into a cone, fill, top with sauce, eat in one bite</td></tr>
+  <tr><td class="rg-ing">1 stalk lemongrass, white bulb only, thinly sliced</td><td rowspan="4" class="rg-op">toast until fragrant and shallots look dry, about 5 min</td><td rowspan="6" class="rg-op">process to a smooth paste</td><td rowspan="9" class="rg-op">bring to a boil, then simmer about 3 min until reduced to about 1 cup</td><td rowspan="11" class="rg-op">cool completely, then stir together</td><td rowspan="18" class="rg-op">arrange components, including reserved toasted coconut, on a platter with sauce in a central bowl; fold a leaf into a cone, fill, top with sauce, eat in one bite</td></tr>
   <tr><td class="rg-ing">1 small shallot, sliced</td></tr>
   <tr><td class="rg-ing">2 slices galangal, coarsely chopped</td></tr>
   <tr><td class="rg-ing">2 tbsp fresh ginger, peeled and chopped</td></tr>
@@ -100,6 +100,6 @@ steps:
 5. Stir in the 2 tablespoons of toasted coconut and the finely chopped peanuts.
 
 ### Assemble and Serve
-1. Arrange the diced lime, ginger, shallots, peanuts, chilies, dried shrimp, and leaves on a large platter.
+1. Arrange the diced lime, ginger, shallots, peanuts, chilies, dried shrimp, reserved toasted coconut, and leaves on a large platter.
 2. Place the sauce in a central bowl.
 3. To eat, fold a leaf into a small cup or cone. Place a small amount of each ingredient inside, top with a spoonful of sauce, and eat in one bite.

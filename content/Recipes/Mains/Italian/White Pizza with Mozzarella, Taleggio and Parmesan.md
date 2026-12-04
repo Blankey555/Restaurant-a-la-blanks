@@ -1,6 +1,6 @@
 ---
 tags: [italian, european, mediterranean, cheese, pizza, baked, vegetarian, untested]
-total_time: 15 mins
+total_time: 15 mins assembly and baking, plus at least 1 hour stone preheating; dough preparation separate
 yield: 2 servings
 difficulty: easy
 ---
@@ -11,18 +11,18 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - "Heat a pizza stone at the oven's highest setting for at least 1 hour"
+- Heat a pizza stone at the oven's highest setting for at least 1 hour
 steps:
-  op: "scatter Parmesan; serve"
+  op: scatter Parmesan; serve
   of:
-    - op: "bake on the stone 4 to 8 min until golden and bubbling"
-      of:
-        - "1 12-inch round pizza dough, stretched"
-        - "4 tsp heavy cream"
-        - "2 oz fresh mozzarella, torn"
-        - "1 1/2 oz fresh taleggio, torn"
-        - "black pepper (8 to 10 grinds)"
-    - "1 oz Parmesan, finely grated"
+  - op: bake on the stone 4 to 8 min until golden and bubbling
+    of:
+    - 1 12-inch round pizza dough, stretched
+    - 4 tsp heavy cream
+    - 2 oz fresh mozzarella, torn
+    - 1 1/2 oz fresh taleggio, torn
+    - black pepper (8 to 10 grinds)
+  - 1 oz Parmesan, finely grated
 %%
 
 <table class="recipe-grid">

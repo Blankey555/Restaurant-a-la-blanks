@@ -1,7 +1,7 @@
 ---
 tags: [american, north-american, cheese, fried, make-ahead, freezer-friendly, vegetarian, party, untested]
-cook_time: 25 mins
-total_time: 1 hour 25 mins
+cook_time: 2 to 2 1/2 mins per frying batch, plus oil heating; overall time depends on batch count
+total_time: preparation and breading, at least 1 hour freezing, then oil heating and batch frying
 yield: about 24 pieces
 difficulty: medium
 ---
@@ -13,22 +13,22 @@ difficulty: medium
 
 %%recipe-grid-spec
 steps:
-  op: "fry in batches at 350°F, turning, 2 to 2 1/2 min until golden and crisp; drain; salt; serve with marinara"
+  op: fry in batches at 350°F, turning, 2 to 2 1/2 min per batch until golden and crisp; drain; salt; serve with marinara
   of:
-    - op: "freeze on a rack at least 1 hour"
+  - op: freeze on a rack at least 1 hour
+    of:
+    - op: 'coat twice: flour, egg, panko, then egg and panko again'
       of:
-        - op: "coat twice: flour, egg, panko, then egg and panko again"
-          of:
-            - "1 lb low-moisture mozzarella, cut 3 x 1/2 inch"
-            - "3/4 cup all-purpose flour"
-            - "3 large eggs + 3 tbsp whole milk, whisked"
-            - "2 cups panko + 1 1/2 tsp garlic powder + 1 1/2 tsp onion powder + 1 tsp each dried basil, oregano, parsley, thyme"
-    - "vegetable oil, about 6 cups, 2 inches deep"
-    - "kosher salt + spicy marinara sauce"
+      - 1 lb low-moisture mozzarella, cut 3 x 1/2 inch
+      - 3/4 cup all-purpose flour
+      - 3 large eggs + 3 tbsp whole milk, whisked
+      - 2 cups panko + 1 1/2 tsp garlic powder + 1 1/2 tsp onion powder + 1 tsp each dried basil, oregano, parsley, thyme
+  - vegetable oil, about 6 cups, 2 inches deep
+  - kosher salt + spicy marinara sauce
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">1 lb low-moisture mozzarella, cut 3 x 1/2 inch</td><td rowspan="4" class="rg-op">coat twice: flour, egg, panko, then egg and panko again</td><td rowspan="4" class="rg-op">freeze on a rack at least 1 hour</td><td rowspan="6" class="rg-op">fry in batches at 350°F, turning, 2 to 2 1/2 min until golden and crisp; drain; salt; serve with marinara</td></tr>
+  <tr><td class="rg-ing">1 lb low-moisture mozzarella, cut 3 x 1/2 inch</td><td rowspan="4" class="rg-op">coat twice: flour, egg, panko, then egg and panko again</td><td rowspan="4" class="rg-op">freeze on a rack at least 1 hour</td><td rowspan="6" class="rg-op">fry in batches at 350°F, turning, 2 to 2 1/2 min per batch until golden and crisp; drain; salt; serve with marinara</td></tr>
   <tr><td class="rg-ing">3/4 cup all-purpose flour</td></tr>
   <tr><td class="rg-ing">3 large eggs + 3 tbsp whole milk, whisked</td></tr>
   <tr><td class="rg-ing">2 cups panko + 1 1/2 tsp garlic powder + 1 1/2 tsp onion powder + 1 tsp each dried basil, oregano, parsley, thyme</td></tr>
@@ -60,7 +60,7 @@ steps:
 2. One piece at a time, dredge the cheese in flour (shake off excess), dip in egg, and coat in panko, pressing it on. Repeat the egg and panko for a second coat. Set on a wire rack in a rimmed baking sheet.
 3. Freeze the rack of breaded cheese at least 1 hour.
 4. Clip a deep-fry thermometer to a large pot and add oil to come 2 inches up the sides. Heat over medium-high to 350°F.
-5. Fry in batches, turning now and then, 2 to 2 1/2 minutes, until golden and crisp. Drain on paper towels and salt while hot. Serve with marinara.
+5. Fry in batches, turning now and then, 2 to 2 1/2 minutes per batch, until golden and crisp. Drain on paper towels and salt while hot. Serve with marinara.
 
 ## Notes
 

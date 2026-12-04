@@ -9,25 +9,25 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - Preheat oven to 300°F; line a baking sheet with parchment
+- Preheat oven to 300°F; line a baking sheet with parchment
 steps:
-  op: "spread in a single layer; bake 300°F 30 to 40 min, turning once halfway, until dry and crunchy; cool completely on the pan"
+  op: spread in a single layer; bake 300°F 30 to 40 min, turning once halfway, until dry and crunchy; cool completely on the pan
   of:
-    - op: toss until evenly coated
+  - op: toss until evenly coated
+    of:
+    - op: fold together until fully incorporated
       of:
-        - op: fold together until fully incorporated
-          of:
-            - op: mix well
-              of:
-                - "½ cup brown sugar"
-                - 1 tsp cinnamon
-                - "½ tsp salt"
-                - 1 tsp vanilla extract
-                - "¼ to ½ tsp cayenne pepper (or more to taste)"
-            - op: whip 5 to 10 min until very stiff with firm peaks
-              of:
-                - 1 egg white
-        - 2 cups pecans
+      - op: mix well
+        of:
+        - ½ cup brown sugar
+        - 1 tsp cinnamon
+        - ½ tsp salt
+        - 1 tsp vanilla extract
+        - ¼ to ½ tsp cayenne pepper (or more to taste)
+      - op: whip 5 to 10 min until very stiff with firm peaks
+        of:
+        - 1 egg white
+    - 2 cups pecans
 %%
 
 <table class="recipe-grid">
@@ -67,7 +67,7 @@ steps:
 ---
 
 ## Notes
-- Stiff egg white peaks are essential. This is what builds the thick candy shell rather than a thin sticky glaze.
+- Whipping to stiff peaks is the tested method used for this version, not a universal requirement for candied nuts.
 - Do not rush the cooling step.
 - Store in an airtight container at room temperature for up to two weeks.
 - For extra heat, increase cayenne freely. The sweetness handles a surprising amount.

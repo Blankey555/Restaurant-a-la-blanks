@@ -1,6 +1,6 @@
 ---
 tags: [american, north-american, cookie, baked, vegetarian, untested]
-total_time: 45 mins
+total_time: preparation plus at least 12 hours chilling, 13 to 16 mins baking per batch and at least 20 mins cooling
 yield: 12 to 18 cookies
 difficulty: medium
 ---
@@ -11,38 +11,38 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - "Line a baking sheet with parchment or a nonstick mat"
+- Line a baking sheet with parchment or a nonstick mat
 steps:
-  op: "sprinkle hot cookies with flaky salt; cool at least 20 min"
+  op: sprinkle hot cookies with flaky salt; cool at least 20 min
   of:
-    - op: "scoop 12 to 18 balls 3 inches apart; bake at 325°F 13 to 16 min"
+  - op: scoop 12 to 18 balls 3 inches apart; bake at 325°F 13 to 16 min per batch
+    of:
+    - op: fold in chocolate; chill at least 12 hours
       of:
-        - op: "fold in chocolate; chill at least 12 hours"
+      - op: mix in dry ingredients on low until just combined
+        of:
+        - op: beat in eggs and vanilla 5 min
           of:
-            - op: "mix in dry ingredients on low until just combined"
-              of:
-                - op: "beat in eggs and vanilla 5 min"
-                  of:
-                    - op: "cream 5 min"
-                      of:
-                        - "8 tbsp (113 g) unsalted butter, room temperature"
-                        - "1/2 cup (120 ml) tahini, well stirred"
-                        - "1 cup (200 g) granulated sugar"
-                    - "1 large egg + 1 egg yolk"
-                    - "1 tsp vanilla extract"
-                - op: "sift together"
-                  of:
-                    - "1 cup plus 2 tbsp (150 g) all-purpose flour or matzo cake meal"
-                    - "1/2 tsp baking soda"
-                    - "1/2 tsp baking powder"
-                    - "1 tsp kosher salt"
-            - "1 3/4 cups (230 g) chocolate chips or chunks"
-    - "flaky salt"
+          - op: cream 5 min
+            of:
+            - 8 tbsp (113 g) unsalted butter, room temperature
+            - 1/2 cup (120 ml) tahini, well stirred
+            - 1 cup (200 g) granulated sugar
+          - 1 large egg + 1 egg yolk
+          - 1 tsp vanilla extract
+        - op: sift together
+          of:
+          - 1 cup plus 2 tbsp (150 g) all-purpose flour or matzo cake meal
+          - 1/2 tsp baking soda
+          - 1/2 tsp baking powder
+          - 1 tsp kosher salt
+      - 1 3/4 cups (230 g) chocolate chips or chunks
+  - flaky salt
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="7">Line a baking sheet with parchment or a nonstick mat</td></tr>
-  <tr><td class="rg-ing">8 tbsp (113 g) unsalted butter, room temperature</td><td rowspan="3" class="rg-op">cream 5 min</td><td rowspan="5" class="rg-op">beat in eggs and vanilla 5 min</td><td rowspan="9" class="rg-op">mix in dry ingredients on low until just combined</td><td rowspan="10" class="rg-op">fold in chocolate; chill at least 12 hours</td><td rowspan="10" class="rg-op">scoop 12 to 18 balls 3 inches apart; bake at 325°F 13 to 16 min</td><td rowspan="11" class="rg-op">sprinkle hot cookies with flaky salt; cool at least 20 min</td></tr>
+  <tr><td class="rg-ing">8 tbsp (113 g) unsalted butter, room temperature</td><td rowspan="3" class="rg-op">cream 5 min</td><td rowspan="5" class="rg-op">beat in eggs and vanilla 5 min</td><td rowspan="9" class="rg-op">mix in dry ingredients on low until just combined</td><td rowspan="10" class="rg-op">fold in chocolate; chill at least 12 hours</td><td rowspan="10" class="rg-op">scoop 12 to 18 balls 3 inches apart; bake at 325°F 13 to 16 min per batch</td><td rowspan="11" class="rg-op">sprinkle hot cookies with flaky salt; cool at least 20 min</td></tr>
   <tr><td class="rg-ing">1/2 cup (120 ml) tahini, well stirred</td></tr>
   <tr><td class="rg-ing">1 cup (200 g) granulated sugar</td></tr>
   <tr><td colspan="2" class="rg-ing">1 large egg + 1 egg yolk</td></tr>
@@ -80,6 +80,6 @@ steps:
 
 ## Notes
 
-- The source says the 12-hour chill is what keeps the cookies tender; the stated 45-minute total does not include it.
+- The source says the 12-hour chill is what keeps the cookies tender; it is now included explicitly in the elapsed-time description.
 - Matzo cake meal can replace the flour.
 - Recipe from chef Danielle Oron.

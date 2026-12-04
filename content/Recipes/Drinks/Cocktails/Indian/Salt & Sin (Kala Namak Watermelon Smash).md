@@ -11,18 +11,18 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - Rim a rocks glass with black salt and chaat masala mix
+- Rim a rocks glass with black salt and chaat masala mix
 steps:
   op: shake hard with ice 15 seconds; strain over fresh ice into the rimmed glass; garnish with watermelon wedge and mint sprig
   of:
-    - op: stir until the sugar dissolves, tasting as you go
-      of:
-        - 3 oz fresh watermelon juice, strained
-        - "¾ oz fresh lime juice"
-        - "¼ tsp black salt (kala namak)"
-        - "½ tsp sugar or simple syrup, or to taste"
-        - "optional: pinch each of chaat masala, black pepper, Tajín, or cumin"
-    - "1½ oz clean neutral vodka"
+  - op: stir until the sugar dissolves, tasting as you go
+    of:
+    - 3 oz fresh watermelon juice, strained
+    - ¾ oz fresh lime juice
+    - ¼ tsp black salt (kala namak)
+    - ½ tsp sugar or simple syrup, or to taste
+    - 'optional: pinch each of chaat masala, black pepper, Tajín, or cumin'
+  - 1½ oz clean neutral vodka
 %%
 
 <table class="recipe-grid">
@@ -96,7 +96,7 @@ steps:
 - Strain the watermelon juice through a fine mesh sieve. Seeds and pulp will clog a shaker and cloud the drink unnecessarily.
 - Black salt is the defining ingredient. Its sulfurous, savory depth transforms the watermelon from sweet to complex. Do not substitute regular salt.
 - Chaat masala already contains black salt. Add it gradually and taste before adjusting the black salt level.
-- The spritz variants benefit from a touch more sugar since they lack the alcohol to balance sweetness.
+- The spritz variants still contain alcohol from the prosecco or sparkling rosé, even though they omit distilled spirits. Adjust sugar to taste for the chosen wine.
 - Blanco tequila keeps the drink bright. Reposado adds a rounder, oaked quality that works well with the chaat masala variant.
 - Mint is optional but adds a fresh herbal note on the nose that works especially well in the spritz versions.
 - For a large batch, scale the base as a concentrate and build or shake individual portions to order.

@@ -8,7 +8,7 @@ tags:
 prep_time: 10 mins
 cook_time: 15 mins
 total_time: 25 mins
-yield: 3 to 4 servings
+yield: 3 crepes
 difficulty: easy
 aliases:
 - Recipes/Mains/Chinese/Dan Bing (Taiwanese Egg Crepe)
@@ -20,34 +20,37 @@ aliases:
 
 %%recipe-grid-spec
 steps:
-  op: "serve with dipping sauce"
+  op: serve with dipping sauce
   of:
-    - op: "roll egg side in; slice"
+  - op: roll egg side in; slice
+    of:
+    - op: cook until egg nearly set; flip 10 sec
       of:
-        - op: "cook until egg nearly set; flip 10 sec"
+      - op: pour egg over the crepe, spreading it
+        of:
+        - op: cook 1/2 cup batter in oiled nonstick pan over medium, 3 to 4 min; flip
           of:
-            - op: "pour egg over the crepe, spreading it"
-              of:
-                - op: "cook 1/2 cup batter in oiled nonstick pan over medium, 3 to 4 min; flip"
-                  of:
-                    - op: "mix; rest 10 min"
-                      of:
-                        - "1/2 cup all-purpose flour"
-                        - "2 tbsp cornstarch"
-                        - "1 cup water"
-                - op: "beat 1 egg per crepe with seasonings"
-                  of:
-                    - "3 eggs"
-                    - "1/4 to 1/2 tsp salt + 1/4 tsp white pepper + dash of sesame oil"
-                    - "2 to 3 scallions, chopped"
-    - op: "whisk"
-      of:
-        - "2 tbsp soy sauce + 1 tsp rice vinegar"
-        - "chili oil and sesame oil, to taste"
-        - "1/4 tsp crushed garlic (optional)"
+          - op: mix; rest 10 min
+            of:
+            - 1/2 cup all-purpose flour
+            - 2 tbsp cornstarch
+            - 1 cup water
+        - op: beat 1 egg per crepe with seasonings
+          of:
+          - 3 eggs
+          - 1/4 to 1/2 tsp salt + 1/4 tsp white pepper + dash of sesame oil
+          - 2 to 3 scallions, chopped
+  - op: whisk
+    of:
+    - 2 tbsp soy sauce + 1 tsp rice vinegar
+    - chili oil and sesame oil, to taste
+    - 1/4 tsp crushed garlic (optional)
+setup:
+- Makes 3 crepes, using 1 egg each. Lightly coat the pan with neutral oil.
 %%
 
 <table class="recipe-grid">
+  <tr><td class="rg-setup" colspan="7">Makes 3 crepes, using 1 egg each. Lightly coat the pan with neutral oil.</td></tr>
   <tr><td class="rg-ing">1/2 cup all-purpose flour</td><td rowspan="3" class="rg-op">mix; rest 10 min</td><td rowspan="3" class="rg-op">cook 1/2 cup batter in oiled nonstick pan over medium, 3 to 4 min; flip</td><td rowspan="6" class="rg-op">pour egg over the crepe, spreading it</td><td rowspan="6" class="rg-op">cook until egg nearly set; flip 10 sec</td><td rowspan="6" class="rg-op">roll egg side in; slice</td><td rowspan="9" class="rg-op">serve with dipping sauce</td></tr>
   <tr><td class="rg-ing">2 tbsp cornstarch</td></tr>
   <tr><td class="rg-ing">1 cup water</td></tr>
@@ -66,6 +69,8 @@ steps:
 - 1/2 cup all-purpose flour
 - 2 tablespoons cornstarch
 - 1 cup water
+
+- Neutral oil, as needed to lightly coat the pan
 
 ### For the egg
 

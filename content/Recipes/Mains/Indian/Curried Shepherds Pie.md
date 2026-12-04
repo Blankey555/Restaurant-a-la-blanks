@@ -11,39 +11,39 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - "Preheat the broiler"
+- Preheat the broiler
 steps:
-  op: "broil until golden on top"
+  op: broil until golden on top
   of:
-    - op: "spoon hot meat into a heated 8-cup dish; top with mash; smooth"
+  - op: spoon hot meat into a heated 8-cup broiler-safe dish, including its handles; top with mash; smooth
+    of:
+    - op: add beef, season; add tomatoes, broth, sugar; simmer 20 to 30 min
       of:
-        - op: "add beef, season; add tomatoes, broth, sugar; simmer 20 to 30 min"
-          of:
-            - op: "sweat onions and garlic; add spices briefly"
-              of:
-                - "1 tbsp peanut, vegetable or corn oil"
-                - "3/4 cup finely chopped onions"
-                - "1 tbsp finely minced garlic"
-                - "1 tbsp curry powder + 1 tsp ground cumin + 1 tsp ground coriander"
-            - "2 lb lean ground beef"
-            - "salt and pepper"
-            - "1 cup crushed canned tomatoes"
-            - "1/2 cup chicken broth"
-            - "1 tsp sugar"
-        - op: "rice; stir in peas; beat in milk, 2 tbsp butter, pepper"
-          of:
-            - op: "boil in salted water 10 to 15 min; drain"
-              of:
-                - "6 Russet potatoes (about 2 lb), cubed"
-            - "2 cups cooked green peas"
-            - "1/2 cup hot milk"
-            - "2 tbsp butter"
-    - "1 tbsp butter, dotted"
+      - op: sweat onions and garlic; add spices briefly
+        of:
+        - 1 tbsp peanut, vegetable or corn oil
+        - 3/4 cup finely chopped onions
+        - 1 tbsp finely minced garlic
+        - 1 tbsp curry powder + 1 tsp ground cumin + 1 tsp ground coriander
+      - 2 lb lean ground beef
+      - salt and pepper
+      - 1 cup crushed canned tomatoes
+      - 1/2 cup chicken broth
+      - 1 tsp sugar
+    - op: rice; stir in peas; beat in milk, 2 tbsp butter, pepper
+      of:
+      - op: boil in salted water 10 to 15 min; drain
+        of:
+        - 6 Russet potatoes (about 2 lb), cubed
+      - 2 cups cooked green peas
+      - 1/2 cup hot milk
+      - 2 tbsp butter
+  - 1 tbsp butter, dotted
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="5">Preheat the broiler</td></tr>
-  <tr><td class="rg-ing">1 tbsp peanut, vegetable or corn oil</td><td rowspan="4" class="rg-op">sweat onions and garlic; add spices briefly</td><td rowspan="9" class="rg-op">add beef, season; add tomatoes, broth, sugar; simmer 20 to 30 min</td><td rowspan="13" class="rg-op">spoon hot meat into a heated 8-cup dish; top with mash; smooth</td><td rowspan="14" class="rg-op">broil until golden on top</td></tr>
+  <tr><td class="rg-ing">1 tbsp peanut, vegetable or corn oil</td><td rowspan="4" class="rg-op">sweat onions and garlic; add spices briefly</td><td rowspan="9" class="rg-op">add beef, season; add tomatoes, broth, sugar; simmer 20 to 30 min</td><td rowspan="13" class="rg-op">spoon hot meat into a heated 8-cup broiler-safe dish, including its handles; top with mash; smooth</td><td rowspan="14" class="rg-op">broil until golden on top</td></tr>
   <tr><td class="rg-ing">3/4 cup finely chopped onions</td></tr>
   <tr><td class="rg-ing">1 tbsp finely minced garlic</td></tr>
   <tr><td class="rg-ing">1 tbsp curry powder + 1 tsp ground cumin + 1 tsp ground coriander</td></tr>
@@ -86,9 +86,9 @@ steps:
 4. Preheat the broiler.
 5. Drain the potatoes, pass through a ricer or food mill back into the pot, stir in the peas and warm briefly.
 6. Beat in the hot milk, 2 tablespoons butter and pepper (white preferred).
-7. Spoon the hot meat into a heated 8-cup baking dish, top with the potatoes, smooth, and dot with the last tablespoon of butter.
+7. Spoon the hot meat into a heated 8-cup broiler-safe baking dish, including its handles, top with the potatoes, smooth, and dot with the last tablespoon of butter.
 8. Broil until golden brown and serve at once.
 
 ## Notes
 
-- A souffle dish works well as the baking dish (per the source).
+- The source suggests a souffle dish; use one only if rated broiler-safe, including its handles.

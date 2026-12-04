@@ -11,18 +11,18 @@ difficulty: easy
 steps:
   op: taste, adjust pepper and cheese; serve immediately
   of:
-    - op: toss vigorously while the popcorn is still hot and buttered
+  - op: toss vigorously while the popcorn is still hot and buttered
+    of:
+    - op: drizzle over and toss quickly to coat
       of:
-        - op: drizzle over and toss quickly to coat
-          of:
-            - op: "pop covered over medium-high heat, shaking often, until pops slow to 2 to 3 seconds apart; transfer to a large bowl"
-              of:
-                - 3 tbsp neutral oil
-                - "½ cup popcorn kernels"
-            - 3 tbsp unsalted butter, melted
-        - "¾ cup finely grated Pecorino Romano"
-        - "1½ tsp freshly cracked black pepper"
-    - "½ tsp flaky salt"
+      - op: pop covered over medium-high heat, shaking often, until pops slow to 2 to 3 seconds apart; transfer to a large bowl
+        of:
+        - 3 tbsp neutral oil
+        - ½ cup popcorn kernels
+      - 3 tbsp unsalted butter, melted
+    - ¾ cup finely grated Pecorino Romano
+    - 1½ tsp freshly cracked black pepper
+  - ½ tsp flaky salt
 %%
 
 <table class="recipe-grid">
@@ -39,7 +39,7 @@ steps:
 - ½ cup popcorn kernels
 - 3 tbsp neutral oil (for popping)
 - 3 tbsp unsalted butter, melted
-- ¾ cup finely grated Pecorino Romano (microplane-grated for best adhesion)
+- ¾ cup finely grated Pecorino Romano (Microplane-grated preferred)
 - 1½ tsp freshly cracked black pepper, or more to taste
 - ½ tsp flaky salt
 
@@ -58,8 +58,8 @@ steps:
 ---
 
 ## Notes
-- Microplane-grated Pecorino is essential. Pre-grated or coarsely grated cheese will not adhere properly and will fall to the bottom of the bowl.
-- Work quickly after popping. The cheese sticks best while the popcorn is still hot.
+- Finely grated Pecorino, preferably grated with a Microplane, is the preference here. Coarser or pre-grated cheese can give a different texture and may leave more loose cheese in the bowl.
+- Work quickly after popping. Toss while hot for the preferred coating; how evenly it clings will vary with the cheese and grating.
 - Black pepper is the star here. Be generous. It should have a noticeable bite.
 - Parmesan can substitute for Pecorino but will produce a milder, less sharp result.
 - For extra richness, brown the butter before drizzling.

@@ -15,23 +15,23 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - Fill larger bowl halfway with ice; nest smaller bowl on top
-  - Set up smoker for cold smoking with dry applewood, cherry, or pecan chips; keep under 90°F
+- Fill larger bowl halfway with ice; nest smaller bowl on top
+- Set up smoker for cold smoking with dry applewood, cherry, or pecan chips; keep under 90°F
 steps:
   op: whip cold in a chilled bowl to soft or medium peaks
   of:
-    - op: refrigerate sealed, ideally overnight to deepen the smoke
+  - op: refrigerate sealed, ideally overnight to deepen the smoke
+    of:
+    - op: cold smoke with air under 90°F for 45 min; measure cream and keep at 40°F or below, replenishing ice or pausing to rechill as needed, stirring every 20 to 30 min; extend in 15 to 30 min increments to taste
       of:
-        - op: cold smoke under 90°F 45 min, stirring every 20 to 30 min; extend in 15 to 30 min increments to taste
-          of:
-            - 1 cup heavy cream (36% fat or higher), in the ice-nested bowl
-    - "optional: sweetener to taste, added while whipping"
+      - 1 cup heavy cream (36% fat or higher), in the ice-nested bowl
+  - 'optional: sweetener to taste, added while whipping'
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="4">Fill larger bowl halfway with ice; nest smaller bowl on top</td></tr>
   <tr><td class="rg-setup" colspan="4">Set up smoker for cold smoking with dry applewood, cherry, or pecan chips; keep under 90°F</td></tr>
-  <tr><td class="rg-ing">1 cup heavy cream (36% fat or higher), in the ice-nested bowl</td><td class="rg-op">cold smoke under 90°F 45 min, stirring every 20 to 30 min; extend in 15 to 30 min increments to taste</td><td class="rg-op">refrigerate sealed, ideally overnight to deepen the smoke</td><td rowspan="2" class="rg-op">whip cold in a chilled bowl to soft or medium peaks</td></tr>
+  <tr><td class="rg-ing">1 cup heavy cream (36% fat or higher), in the ice-nested bowl</td><td class="rg-op">cold smoke with air under 90°F for 45 min; measure cream and keep at 40°F or below, replenishing ice or pausing to rechill as needed, stirring every 20 to 30 min; extend in 15 to 30 min increments to taste</td><td class="rg-op">refrigerate sealed, ideally overnight to deepen the smoke</td><td rowspan="2" class="rg-op">whip cold in a chilled bowl to soft or medium peaks</td></tr>
   <tr><td colspan="3" class="rg-ing">optional: sweetener to taste, added while whipping</td></tr>
 </table>
 
@@ -52,9 +52,9 @@ steps:
 
 **Set up**
 
-1. Fill the larger metal bowl halfway with ice. Nest the smaller bowl on top and pour in the cream. The wide surface maximizes smoke exposure while the ice keeps the cream out of the temperature danger zone.
+1. Fill the larger metal bowl halfway with ice. Nest the smaller bowl on top and pour in the cream. The wide surface maximizes smoke exposure while the ice chills the cream.
 2. Set up the smoker for cold smoking: a small amount of dry wood chips smoldering with no charcoal beneath them, producing smoke without meaningful heat. Do not soak the chips. Wet chips produce steam before smoke and dilute the flavor.
-3. Monitor smoker temperature. It must stay under 90°F. Open vents or remove wood if it climbs.
+3. Keep smoker air under 90°F, and separately measure the cream with a food thermometer. Keep the cream at 40°F or below; replenish ice or pause smoking to rechill as needed.
 
 **Smoke**
 
@@ -70,7 +70,7 @@ steps:
 ---
 
 ## Notes
-- Do not sweeten before smoking. Sugar interferes with how the smoke compounds bind to the fat. Sweeten at the whipping stage.
+- Sweeten at the whipping stage so you can adjust sweetness after tasting the smoked cream.
 - Applewood, cherry, and pecan are gentle enough for dairy. Hickory and mesquite will overwhelm it.
 - Cream must stay cold throughout. Replenish the ice if the smoke session runs long.
 - A sealed container in the fridge is essential. Smoked cream absorbs other fridge odors and transfers smoke to neighboring foods.

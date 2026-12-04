@@ -1,6 +1,6 @@
 ---
 tags: [italian, european, mediterranean, casserole, baked, vegetarian, gluten-free, vegan-adaptable, comfort-food, make-ahead, untested]
-total_time: 1 hour 30 mins
+total_time: preparation plus 1 hour chilling (sauce made meanwhile), 30 to 35 mins baking and 10 mins resting
 yield: 4 servings
 difficulty: medium
 ---
@@ -54,12 +54,18 @@ steps:
 
 ## Ingredients
 
+### Polenta
+
 - 2 ¾ cups/660 milliliters whole milk
 - 3 garlic cloves, minced
-- 3 ½ tablespoons olive oil
+- 1 ½ tablespoons olive oil (polenta)
+- 2 tablespoons olive oil (drizzling before baking)
 - Kosher salt and freshly ground black pepper
 - 1 ⅓ cups/200 grams instant polenta
 - ⅔ cup/60 grams roughly grated Parmesan (omit for vegan version)
+
+### Tomato sauce
+
 - ¼ cup/60 milliliters olive oil
 - 2 small yellow onions, peeled and finely chopped (about 2 ½ cups/360 grams)
 - 6 garlic cloves, minced
@@ -67,7 +73,13 @@ steps:
 - ⅓ packed cup/10 grams fresh oregano leaves
 - 2 (14-ounce/410-gram) cans (tins) plum tomatoes, roughly crushed by hand
 - 1 teaspoon granulated sugar
+
+### Assembly
+
 - 7 ounces/200 grams fontina cheese or buffalo mozzarella, very thinly sliced
+
+### Topping
+
 - ⅓ cup/30 grams finely grated Parmesan (omit for vegan version)
 - 2 scant tablespoons/5 grams finely chopped fresh parsley
 - ⅓ teaspoon red-pepper flakes
@@ -75,10 +87,10 @@ steps:
 ## Instructions
 
 1. Cut out a piece of parchment paper about 16-by-12 inches/40-by-30 centimeters in size and lay onto a clean work surface.
-2. Prepare the polenta: Add the milk, garlic, 1 ½ tablespoons oil, 1 teaspoon salt, and a good grind of pepper to a medium saucepan. Bring to a bare simmer, stirring occasionally, over medium-high heat. Turn the heat to medium-low and slowly pour in the polenta, whisking continuously, until completely incorporated and there are no lumps. Cook for 2 to 3 minutes, stirring all the while with a spatula. When cooked, the mixture should pull away from the sides of the pan and be quite thick.
-3. Add the Parmesan (omit if vegan), stirring for another 30 seconds to melt. Remove from the heat and transfer the mixture to the parchment paper. Use your hands to quickly shape the polenta into a large cylindrical shape, about 13-inches/32-centimeters long. Use the parchment paper to help you tighten the cylinder and then gently roll the whole thing in the paper, tightening as you go, then twisting in opposite directions at both ends. Refrigerate to set for about 1 hour, or longer if time allows.
-4. Meanwhile, make the sauce: Add the olive oil to a large, ovenproof cast-iron pan that is roughly 11-inches/28-centimeters wide, and heat over medium-high. Once hot, add the onions and cook, stirring occasionally, for 6 minutes, or until softened and lightly colored.
-5. Stir in the garlic, red-pepper flakes, and oregano, and cook until fragrant, about 1 minute. Add the tomatoes and their juices, sugar, a scant ½ cup/100 milliliters water, ¾ teaspoon salt, and a good grind of pepper. Bring to a simmer over medium-high. Turn the heat down to medium and cook, stirring occasionally, for 20 minutes or until the sauce has thickened slightly. Set aside until needed.
+2. Prepare the polenta: Add the milk, the 3 polenta garlic cloves, 1 ½ tablespoons oil, 1 teaspoon salt, and a good grind of pepper to a medium saucepan. Bring to a bare simmer, stirring occasionally, over medium-high heat. Turn the heat to medium-low and slowly pour in the polenta, whisking continuously, until completely incorporated and there are no lumps. Cook for 2 to 3 minutes, stirring all the while with a spatula. When cooked, the mixture should pull away from the sides of the pan and be quite thick.
+3. Add the ⅔ cup polenta Parmesan (omit if vegan), stirring for another 30 seconds to melt. Remove from the heat and transfer the mixture to the parchment paper. Use your hands to quickly shape the polenta into a large cylindrical shape, about 13-inches/32-centimeters long. Use the parchment paper to help you tighten the cylinder and then gently roll the whole thing in the paper, tightening as you go, then twisting in opposite directions at both ends. Refrigerate to set for about 1 hour, or longer if time allows.
+4. Meanwhile, make the sauce: Add the ¼ cup sauce olive oil to a large, ovenproof cast-iron pan that is roughly 11-inches/28-centimeters wide, and heat over medium-high. Once hot, add the onions and cook, stirring occasionally, for 6 minutes, or until softened and lightly colored.
+5. Stir in the 6 sauce garlic cloves, 1 teaspoon red-pepper flakes, and oregano, and cook until fragrant, about 1 minute. Add the tomatoes and their juices, sugar, a scant ½ cup/100 milliliters water, ¾ teaspoon salt, and a good grind of pepper. Bring to a simmer over medium-high. Turn the heat down to medium and cook, stirring occasionally, for 20 minutes or until the sauce has thickened slightly. Set aside until needed.
 6. Heat oven to 450 degrees Fahrenheit/230 degrees Celsius.
 7. Gently unwrap the chilled polenta and transfer to a cutting board. Trim about 1 inch/2 to 3 centimeters off the ends and then cut the polenta into 24 (1-centimeter-thick) slices.
 8. Top the tomato sauce evenly with the sliced fontina, then fan out the polenta slices, overlapping slightly, so that they’re spiraled to cover the top, leaving a 1-centimeter gap from the edge of the pan. Drizzle the polenta with the remaining 2 tablespoons oil and bake for 30 to 35 minutes, or until polenta is golden in places and the sauce is bubbling.

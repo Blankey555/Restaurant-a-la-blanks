@@ -8,32 +8,32 @@ difficulty: medium
 
 %%recipe-grid-spec
 steps:
-  op: "wet the nori edges to seal, wrap tightly in plastic, chill 20 to 30 min; dip in the batter, coat in panko, fry in hot oil until golden and crisp; drizzle with sriracha mayo and teriyaki, sprinkle with sesame seeds, serve with the reserved bang bang sauce"
+  op: wet the nori edges to seal, wrap tightly in plastic, chill 20 to 30 min; remove and discard all plastic wrap; dip in the batter, coat in panko, fry in hot oil until golden and crisp; drizzle with sriracha mayo and teriyaki, sprinkle with sesame seeds, serve with the reserved bang bang sauce
   of:
-    - op: "on plastic wrap, press a thin layer of rice over a nori sheet; center the vegetables and shrimp; cover with more rice; fold the nori around and cap with a second sheet"
+  - op: on plastic wrap, press a thin layer of rice over a nori sheet; center the vegetables and shrimp; cover with more rice; fold the nori around and cap with a second sheet
+    of:
+    - op: rinse until the water runs clear; cook; fold in the vinegar mixture while warm; cool completely
       of:
-        - op: "rinse until the water runs clear; cook; fold in the vinegar mixture while warm; cool completely"
-          of:
-            - "1 1/2 cups sushi rice + 2 cups water + a little salt"
-            - "4 tbsp rice vinegar + 2 tbsp sugar + 1 tsp salt"
-        - op: "cook in a little olive oil with the seasonings; toss with one-third of the bang bang sauce"
-          of:
-            - "400g shrimp"
-            - "1/2 tsp salt + 1/4 tsp pepper + 1 tsp each paprika, garlic powder, onion powder"
-            - op: "whisk to make the bang bang sauce; reserve two-thirds for dipping"
-              of:
-                - "110g mayonnaise + 20g sriracha + 45g sweet chili sauce"
-        - "1/2 cucumber, sliced thickly + 1 medium carrot, cut into thin strips (optional: mango, avocado, or cream cheese)"
-        - "8 nori sheets"
-    - op: "mix the flour and water into a smooth batter; keep the panko in a separate bowl"
+      - 1 1/2 cups sushi rice + 2 cups water + a little salt
+      - 4 tbsp rice vinegar + 2 tbsp sugar + 1 tsp salt
+    - op: cook in a little olive oil with the seasonings; toss with one-third of the bang bang sauce
       of:
-        - "1/2 cup flour + 1/2 to 3/4 cup water"
-        - "1 cup panko breadcrumbs"
-    - "Sriracha mayo + teriyaki sauce + white and black sesame seeds"
+      - 400g shrimp
+      - 1/2 tsp salt + 1/4 tsp pepper + 1 tsp each paprika, garlic powder, onion powder
+      - op: whisk to make the bang bang sauce; reserve two-thirds for dipping
+        of:
+        - 110g mayonnaise + 20g sriracha + 45g sweet chili sauce
+    - '1/2 cucumber, sliced thickly + 1 medium carrot, cut into thin strips (optional: mango, avocado, or cream cheese)'
+    - 8 nori sheets
+  - op: mix the flour and water into a smooth batter; keep the panko in a separate bowl
+    of:
+    - 1/2 cup flour + 1/2 to 3/4 cup water
+    - 1 cup panko breadcrumbs
+  - Sriracha mayo + teriyaki sauce + white and black sesame seeds
 %%
 
 <table class="recipe-grid">
-  <tr><td colspan="2" class="rg-ing">1 1/2 cups sushi rice + 2 cups water + a little salt</td><td rowspan="2" class="rg-op">rinse until the water runs clear; cook; fold in the vinegar mixture while warm; cool completely</td><td rowspan="7" class="rg-op">on plastic wrap, press a thin layer of rice over a nori sheet; center the vegetables and shrimp; cover with more rice; fold the nori around and cap with a second sheet</td><td rowspan="10" class="rg-op">wet the nori edges to seal, wrap tightly in plastic, chill 20 to 30 min; dip in the batter, coat in panko, fry in hot oil until golden and crisp; drizzle with sriracha mayo and teriyaki, sprinkle with sesame seeds, serve with the reserved bang bang sauce</td></tr>
+  <tr><td colspan="2" class="rg-ing">1 1/2 cups sushi rice + 2 cups water + a little salt</td><td rowspan="2" class="rg-op">rinse until the water runs clear; cook; fold in the vinegar mixture while warm; cool completely</td><td rowspan="7" class="rg-op">on plastic wrap, press a thin layer of rice over a nori sheet; center the vegetables and shrimp; cover with more rice; fold the nori around and cap with a second sheet</td><td rowspan="10" class="rg-op">wet the nori edges to seal, wrap tightly in plastic, chill 20 to 30 min; remove and discard all plastic wrap; dip in the batter, coat in panko, fry in hot oil until golden and crisp; drizzle with sriracha mayo and teriyaki, sprinkle with sesame seeds, serve with the reserved bang bang sauce</td></tr>
   <tr><td colspan="2" class="rg-ing">4 tbsp rice vinegar + 2 tbsp sugar + 1 tsp salt</td></tr>
   <tr><td colspan="2" class="rg-ing">400g shrimp</td><td rowspan="3" class="rg-op">cook in a little olive oil with the seasonings; toss with one-third of the bang bang sauce</td></tr>
   <tr><td colspan="2" class="rg-ing">1/2 tsp salt + 1/4 tsp pepper + 1 tsp each paprika, garlic powder, onion powder</td></tr>
@@ -99,7 +99,7 @@ steps:
 9. Cover the filling with another thin layer of rice and press gently.
 10. Use the plastic wrap to fold the nori up around the burger, flip it, and cap the open side with a second nori sheet.
 11. Wet the nori edges lightly so they stick. Wrap tightly in plastic and refrigerate at least 20 to 30 minutes to firm up.
-12. Dip the chilled burger into the batter, turning to coat, then press into the panko.
+12. Remove and discard all plastic wrap from the chilled burger. Dip the unwrapped burger into the batter, turning to coat, then press into the panko.
 13. Fry in hot oil, turning occasionally, until golden and crisp on all sides.
 14. Drizzle with sriracha mayo and teriyaki sauce, sprinkle with sesame seeds, and serve with the reserved bang bang sauce.
 

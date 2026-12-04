@@ -11,29 +11,31 @@ difficulty: hard
 
 %%recipe-grid-spec
 setup:
-  - "Line 2 baking sheets with oiled parchment"
+- Line 2 baking sheets with oiled parchment
+- Neutral oil for the work surface, bowl, parchment and bagel tops.
 steps:
-  op: "bake at 425°F 12 min; rotate; bake 8 to 12 min more until golden"
+  op: bake at 425°F 12 min; rotate; bake 8 to 12 min more until golden
   of:
-    - op: "boil 2 at a time, 30 sec per side; place on cornmeal-dusted parchment; top immediately"
+  - op: boil 2 at a time, 30 sec per side; place on cornmeal-dusted parchment; top immediately
+    of:
+    - op: proof 30 to 60 min until they pass the float test
       of:
-        - op: "proof 30 to 60 min until they pass the float test"
+      - op: divide into 8; roll into 8-inch ropes; wrap into rings with 2-inch holes
+        of:
+        - op: proof covered in oiled bowl 1 1/2 to 2 hours until 1 1/2 times larger
           of:
-            - op: "divide into 8; roll into 8-inch ropes; wrap into rings with 2-inch holes"
-              of:
-                - op: "proof covered in oiled bowl 1 1/2 to 2 hours until 1 1/2 times larger"
-                  of:
-                    - op: "mix 1 min; rest 5 min; knead 2 min until smooth and slightly tacky"
-                      of:
-                        - "510 g (about 4 1/4 cups) sprouted or regular whole wheat flour + 1 1/4 tsp fine sea salt + 1 1/4 tsp instant yeast"
-                        - "408 ml (1 2/3 cups + 1 1/2 tsp) lukewarm water + 1 tbsp barley malt, agave or honey"
-        - "water bath + 2 tbsp baking soda, malt syrup or honey"
-        - "cornmeal or semolina"
-    - "2 to 4 tbsp topping: sesame, poppy, caraway, nigella or onion flakes"
+          - op: mix 1 min; rest 5 min; knead 2 min until smooth and slightly tacky
+            of:
+            - 510 g (about 4 1/4 cups) sprouted or regular whole wheat flour + 1 1/4 tsp fine sea salt + 1 1/4 tsp instant yeast
+            - 408 ml (1 2/3 cups + 1 1/2 tsp) lukewarm water + 1 tbsp barley malt, agave or honey
+    - water bath + 2 tbsp baking soda, malt syrup or honey
+    - cornmeal or semolina
+  - '2 to 4 tbsp topping: sesame, poppy, caraway, nigella or onion flakes'
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="7">Line 2 baking sheets with oiled parchment</td></tr>
+  <tr><td class="rg-setup" colspan="7">Neutral oil for the work surface, bowl, parchment and bagel tops.</td></tr>
   <tr><td class="rg-ing">510 g (about 4 1/4 cups) sprouted or regular whole wheat flour + 1 1/4 tsp fine sea salt + 1 1/4 tsp instant yeast</td><td rowspan="2" class="rg-op">mix 1 min; rest 5 min; knead 2 min until smooth and slightly tacky</td><td rowspan="2" class="rg-op">proof covered in oiled bowl 1 1/2 to 2 hours until 1 1/2 times larger</td><td rowspan="2" class="rg-op">divide into 8; roll into 8-inch ropes; wrap into rings with 2-inch holes</td><td rowspan="2" class="rg-op">proof 30 to 60 min until they pass the float test</td><td rowspan="4" class="rg-op">boil 2 at a time, 30 sec per side; place on cornmeal-dusted parchment; top immediately</td><td rowspan="5" class="rg-op">bake at 425°F 12 min; rotate; bake 8 to 12 min more until golden</td></tr>
   <tr><td class="rg-ing">408 ml (1 2/3 cups + 1 1/2 tsp) lukewarm water + 1 tbsp barley malt, agave or honey</td></tr>
   <tr><td colspan="5" class="rg-ing">water bath + 2 tbsp baking soda, malt syrup or honey</td></tr>
@@ -50,6 +52,7 @@ steps:
 - 1 tablespoon barley malt, agave syrup, or honey
 - 2 tablespoons baking soda, malt syrup or honey for boiling water bath
 - Cornmeal or semolina flour for baking sheets
+- Neutral oil, as needed for the work surface, bowl, parchment and bagel tops
 - 2 to 4 tablespoons topping of your choice: sesame seeds, poppy seeds, caraway seeds, nigella seeds, onion flakes
 
 ## Instructions

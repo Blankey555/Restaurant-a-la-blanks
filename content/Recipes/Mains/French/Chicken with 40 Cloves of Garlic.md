@@ -11,29 +11,29 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - "Preheat oven to 375°F"
+- Preheat oven to 375°F
 steps:
-  op: "serve chicken, juices and garlic with bread; squeeze garlic onto bread"
+  op: serve chicken, juices and garlic with bread; squeeze garlic onto bread
   of:
-    - op: "cover tightly with foil and lid; bake 90 min without opening"
+  - op: cover tightly with foil and lid; bake 90 min without opening, then check thickest chicken reaches 165°F, avoiding bone; continue if needed
+    of:
+    - op: 'layer in a 6-quart casserole: vegetables, then chicken; pour on vermouth; season; tuck in garlic'
       of:
-        - op: "layer in a 6-quart casserole: vegetables, then chicken; pour on vermouth; season; tuck in garlic"
-          of:
-            - op: "coat evenly with oil"
-              of:
-                - "2/3 cup olive oil"
-                - "8 chicken drumsticks + 8 chicken thighs"
-            - "4 celery ribs, cut in 4-inch strips + 2 cups chopped onion"
-            - "6 parsley sprigs + 1 tsp dried tarragon"
-            - "1/2 cup dry vermouth"
-            - "2 1/2 tsp salt + 1/4 tsp pepper + dash nutmeg"
-            - "40 cloves garlic, unpeeled"
-    - "sliced French bread"
+      - op: coat evenly with oil
+        of:
+        - 2/3 cup olive oil
+        - 8 chicken drumsticks + 8 chicken thighs
+      - 4 celery ribs, cut in 4-inch strips + 2 cups chopped onion
+      - 6 parsley sprigs + 1 tsp dried tarragon
+      - 1/2 cup dry vermouth
+      - 2 1/2 tsp salt + 1/4 tsp pepper + dash nutmeg
+      - 40 cloves garlic, unpeeled
+  - sliced French bread
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="5">Preheat oven to 375°F</td></tr>
-  <tr><td class="rg-ing">2/3 cup olive oil</td><td rowspan="2" class="rg-op">coat evenly with oil</td><td rowspan="7" class="rg-op">layer in a 6-quart casserole: vegetables, then chicken; pour on vermouth; season; tuck in garlic</td><td rowspan="7" class="rg-op">cover tightly with foil and lid; bake 90 min without opening</td><td rowspan="8" class="rg-op">serve chicken, juices and garlic with bread; squeeze garlic onto bread</td></tr>
+  <tr><td class="rg-ing">2/3 cup olive oil</td><td rowspan="2" class="rg-op">coat evenly with oil</td><td rowspan="7" class="rg-op">layer in a 6-quart casserole: vegetables, then chicken; pour on vermouth; season; tuck in garlic</td><td rowspan="7" class="rg-op">cover tightly with foil and lid; bake 90 min without opening, then check thickest chicken reaches 165°F, avoiding bone; continue if needed</td><td rowspan="8" class="rg-op">serve chicken, juices and garlic with bread; squeeze garlic onto bread</td></tr>
   <tr><td class="rg-ing">8 chicken drumsticks + 8 chicken thighs</td></tr>
   <tr><td colspan="2" class="rg-ing">4 celery ribs, cut in 4-inch strips + 2 cups chopped onion</td></tr>
   <tr><td colspan="2" class="rg-ing">6 parsley sprigs + 1 tsp dried tarragon</td></tr>
@@ -64,7 +64,7 @@ steps:
 1. Put the oil in a shallow dish and turn the chicken pieces in it until evenly coated.
 2. Preheat the oven to 375°F.
 3. In a heavy 6-quart casserole, combine celery, onion, parsley and tarragon. Lay the oiled chicken on top, pour over the vermouth, and season with salt, pepper and nutmeg. Tuck the garlic cloves around the chicken.
-4. Seal the casserole tightly with foil, then the lid. Bake 90 minutes without lifting the lid.
+4. Seal the casserole tightly with foil, then the lid. Bake 90 minutes without lifting the lid, then check the thickest part of the chicken reaches 165°F with a food thermometer, avoiding bone; continue cooking if needed.
 5. Serve the chicken, pan juices and garlic with French bread; squeeze the soft garlic out of its skins and spread it on the bread like butter.
 
 ## Notes

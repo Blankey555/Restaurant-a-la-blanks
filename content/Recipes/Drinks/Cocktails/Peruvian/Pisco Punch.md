@@ -1,7 +1,7 @@
 ---
 tags: [peruvian, latin-american, punch, cocktail-hour, party, session, make-ahead, tested]
 total_time: 15 minutes plus 1 hour chilling
-yield: 8 to 10 servings
+yield: 8 servings matching the single-drink ratios, or up to 10 smaller servings
 difficulty: easy
 ---
 
@@ -9,21 +9,21 @@ difficulty: easy
 steps:
   op: pour over a large block of ice; garnish each serving with a fresh lemon or lime wheel
   of:
-    - op: refrigerate at least 1 hour so the citrus oils infuse; taste and adjust
+  - op: refrigerate at least 1 hour so the citrus oils infuse; taste and adjust
+    of:
+    - op: stir well in a pitcher or punch bowl
       of:
-        - op: stir well in a pitcher or punch bowl
-          of:
-            - 12 oz pisco (acholado or quebranta)
-            - 8 oz fresh pineapple juice, strained
-            - 3 oz fresh lemon juice
-            - 2 oz simple syrup, or to taste
-        - several lemon and lime wheels, for steeping
+      - 12 oz pisco (acholado or quebranta)
+      - 8 oz fresh pineapple juice, strained
+      - 4 oz fresh lemon juice
+      - 2 oz simple syrup, or to taste
+    - several lemon and lime wheels, for steeping
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-ing">12 oz pisco (acholado or quebranta)</td><td rowspan="4" class="rg-op">stir well in a pitcher or punch bowl</td><td rowspan="5" class="rg-op">refrigerate at least 1 hour so the citrus oils infuse; taste and adjust</td><td rowspan="5" class="rg-op">pour over a large block of ice; garnish each serving with a fresh lemon or lime wheel</td></tr>
   <tr><td class="rg-ing">8 oz fresh pineapple juice, strained</td></tr>
-  <tr><td class="rg-ing">3 oz fresh lemon juice</td></tr>
+  <tr><td class="rg-ing">4 oz fresh lemon juice</td></tr>
   <tr><td class="rg-ing">2 oz simple syrup, or to taste</td></tr>
   <tr><td colspan="2" class="rg-ing">several lemon and lime wheels, for steeping</td></tr>
 </table>
@@ -33,7 +33,7 @@ steps:
 ### Punch Base
 - 12 oz pisco (use a good acholado or quebranta for complexity)
 - 8 oz fresh pineapple juice, strained
-- 3 oz fresh lemon juice
+- 4 oz fresh lemon juice
 - 2 oz simple syrup, or to taste
 - Lemon and lime wheels, for garnish and steeping
 

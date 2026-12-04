@@ -1,6 +1,6 @@
 ---
 tags: [israeli, middle-eastern, mediterranean, salad, vegetarian, untested]
-total_time: 20 mins
+total_time: 20 mins (with already-cooked beans and couscous)
 yield: 4 servings
 difficulty: easy
 ---

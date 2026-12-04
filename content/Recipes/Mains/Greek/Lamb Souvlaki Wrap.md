@@ -11,32 +11,32 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - "Light a grill"
+- Light a grill
 steps:
-  op: "stuff pita on parchment; add lettuce, tomato, herb sauce"
+  op: stuff pita on parchment; add lettuce, tomato, herb sauce
   of:
-    - op: "grill, flipping once, about 12 min for medium-rare"
+  - op: grill, flipping once, about 12 min, until center measures 160°F
+    of:
+    - op: mix; shape 4 patties with oiled hands
       of:
-        - op: "mix; shape 4 patties with oiled hands"
-          of:
-            - "400 g ground lamb + 1/2 red onion, chopped"
-            - "40 g minced florina pepper + 4 g paprika + 3 g finely ground black pepper + salt"
-            - "canola oil, for rolling"
-    - op: "grill until lightly charred, 2 min"
-      of:
-        - "4 medium pita breads"
-    - "80 g lettuce, shredded + 1 ripe tomato, sliced"
-    - op: "blend herbs, oil, vinegar; stir in yogurt; salt; chill"
-      of:
-        - "15 g each mint, parsley, dill"
-        - "15 ml olive oil + 10 ml white wine vinegar"
-        - "200 g yogurt + kosher salt"
+      - 400 g ground lamb + 1/2 red onion, chopped
+      - 40 g minced Florina pepper, fresh or jarred/roasted (drained) + 4 g paprika + 3 g finely ground black pepper + salt
+      - canola oil, for rolling
+  - op: grill until lightly charred, 2 min
+    of:
+    - 4 medium pita breads
+  - 80 g lettuce, shredded + 1 ripe tomato, sliced
+  - op: blend herbs, oil, vinegar; stir in yogurt; salt; chill
+    of:
+    - 15 g each mint, parsley, dill
+    - 15 ml olive oil + 10 ml white wine vinegar
+    - 200 g yogurt + kosher salt
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="4">Light a grill</td></tr>
-  <tr><td class="rg-ing">400 g ground lamb + 1/2 red onion, chopped</td><td rowspan="3" class="rg-op">mix; shape 4 patties with oiled hands</td><td rowspan="3" class="rg-op">grill, flipping once, about 12 min for medium-rare</td><td rowspan="8" class="rg-op">stuff pita on parchment; add lettuce, tomato, herb sauce</td></tr>
-  <tr><td class="rg-ing">40 g minced florina pepper + 4 g paprika + 3 g finely ground black pepper + salt</td></tr>
+  <tr><td class="rg-ing">400 g ground lamb + 1/2 red onion, chopped</td><td rowspan="3" class="rg-op">mix; shape 4 patties with oiled hands</td><td rowspan="3" class="rg-op">grill, flipping once, about 12 min, until center measures 160°F</td><td rowspan="8" class="rg-op">stuff pita on parchment; add lettuce, tomato, herb sauce</td></tr>
+  <tr><td class="rg-ing">40 g minced Florina pepper, fresh or jarred/roasted (drained) + 4 g paprika + 3 g finely ground black pepper + salt</td></tr>
   <tr><td class="rg-ing">canola oil, for rolling</td></tr>
   <tr><td colspan="2" class="rg-ing">4 medium pita breads</td><td class="rg-op">grill until lightly charred, 2 min</td></tr>
   <tr><td colspan="3" class="rg-ing">80 g lettuce, shredded + 1 ripe tomato, sliced</td></tr>
@@ -61,7 +61,7 @@ steps:
 
 - 400 grams ground lamb
 - 1/2 red onion, chopped
-- 40 grams minced florina pepper
+- 40 grams minced Florina pepper, fresh or jarred/roasted (drained)
 - 4 grams paprika
 - 3 grams black peppercorns, finely ground
 - kosher salt, to taste
@@ -77,7 +77,7 @@ steps:
 
 1. Herb sauce: blend the dill, mint, parsley, olive oil, and vinegar until smooth. Stir in the yogurt, salt to taste, and refrigerate.
 2. Light a grill. Mix the lamb, onion, florina pepper, paprika, black pepper, and salt, then shape into 4 patties with oiled hands.
-3. Grill the patties, flipping once, about 12 minutes for medium-rare. Grill the pitas, flipping once, until lightly charred, about 2 minutes.
+3. Grill the patties, flipping once, about 12 minutes, until the center reaches 160°F on a food thermometer. Grill the pitas, flipping once, until lightly charred, about 2 minutes.
 4. Set each pita on a sheet of parchment, stuff with lamb, lettuce, and tomato, and drizzle with herb sauce.
 
 ## Notes

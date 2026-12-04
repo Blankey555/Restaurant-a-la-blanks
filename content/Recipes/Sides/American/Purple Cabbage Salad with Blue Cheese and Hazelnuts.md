@@ -12,24 +12,24 @@ difficulty: easy
 
 %%recipe-grid-spec
 steps:
-  op: "top with hazelnuts and blue cheese; toss; garnish with celery leaves and dill"
+  op: top with hazelnuts and blue cheese; toss; garnish with celery leaves and dill
   of:
-    - op: "toss in the dressing"
+  - op: toss in the dressing; cover and refrigerate if holding
+    of:
+    - op: whisk in serving bowl; refrigerate if holding before use
       of:
-        - op: "whisk in serving bowl"
-          of:
-            - "1/2 cup whole milk plain yogurt + 1/2 cup olive oil"
-            - "2 tbsp apple cider vinegar + juice of 1/2 lemon"
-            - "1 large garlic clove, grated"
-            - "1 tsp black pepper + 1 tsp sea salt"
-        - "1/2 head purple cabbage, cored, sliced 1/4 inch"
-        - "2 or 3 long celery stalks, halved lengthwise and diced (leaves reserved)"
-    - "1 cup toasted chopped hazelnuts + 1 cup crumbled blue cheese"
-    - "1 small bunch dill, chopped"
+      - 1/2 cup whole milk plain yogurt + 1/2 cup olive oil
+      - 2 tbsp apple cider vinegar + juice of 1/2 lemon
+      - 1 large garlic clove, grated
+      - 1 tsp black pepper + 1 tsp sea salt
+    - 1/2 head purple cabbage, cored, sliced 1/4 inch
+    - 2 or 3 long celery stalks, halved lengthwise and diced (leaves reserved)
+  - 1 cup toasted chopped hazelnuts + 1 cup crumbled blue cheese
+  - 1 small bunch dill, chopped
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">1/2 cup whole milk plain yogurt + 1/2 cup olive oil</td><td rowspan="4" class="rg-op">whisk in serving bowl</td><td rowspan="6" class="rg-op">toss in the dressing</td><td rowspan="8" class="rg-op">top with hazelnuts and blue cheese; toss; garnish with celery leaves and dill</td></tr>
+  <tr><td class="rg-ing">1/2 cup whole milk plain yogurt + 1/2 cup olive oil</td><td rowspan="4" class="rg-op">whisk in serving bowl; refrigerate if holding before use</td><td rowspan="6" class="rg-op">toss in the dressing; cover and refrigerate if holding</td><td rowspan="8" class="rg-op">top with hazelnuts and blue cheese; toss; garnish with celery leaves and dill</td></tr>
   <tr><td class="rg-ing">2 tbsp apple cider vinegar + juice of 1/2 lemon</td></tr>
   <tr><td class="rg-ing">1 large garlic clove, grated</td></tr>
   <tr><td class="rg-ing">1 tsp black pepper + 1 tsp sea salt</td></tr>
@@ -61,9 +61,9 @@ steps:
 
 ## Instructions
 
-1. Whisk all the dressing ingredients together in a large serving bowl.
+1. Whisk all the dressing ingredients together in a large serving bowl. Refrigerate if holding before use.
 2. Core the cabbage and cut into 1/4 inch strips. Halve the celery lengthwise and dice. Toss both in the dressing.
-3. Serve right away or cover and hold. To serve, add the hazelnuts and blue cheese, toss, and garnish with the celery leaves and dill.
+3. Serve right away or cover and refrigerate until serving. To serve, add the hazelnuts and blue cheese, toss, and garnish with the celery leaves and dill.
 
 ## Notes
 

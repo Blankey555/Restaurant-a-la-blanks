@@ -74,4 +74,6 @@ steps:
 ## Notes
 
 - Not reliably gluten-free: Shaoxing wine usually contains wheat, and the tamari can be swapped for regular soy sauce.
-- Can be stored in the fridge for up to 6 weeks as long as the jar has been sterilized, and you always take some out using a clean, dry metal spoon.
+- Source claim*: Can be stored in the fridge for up to 6 weeks as long as the jar has been sterilized, and you always take some out using a clean, dry metal spoon.
+
+\* untested; not independently validated.

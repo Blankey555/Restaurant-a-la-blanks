@@ -11,36 +11,36 @@ difficulty: easy
 
 %%recipe-grid-spec
 steps:
-  op: "top with scallions"
+  op: top with scallions
   of:
-    - op: "add noodles and sauce; toss until hot"
+  - op: add noodles and sauce; toss until hot
+    of:
+    - op: prepare fresh or dried noodles according to their package until just done; rinse cold; toss with sesame oil
       of:
-        - op: "boil about 3 min; rinse cold; toss with sesame oil"
-          of:
-            - "salt"
-            - "6 oz dried Chinese egg noodles (or 10 to 12 oz fresh)"
-            - "1 tbsp sesame oil"
-        - op: "add vegetables with salt; cook until soft and dry"
-          of:
-            - op: "fry ginger 1 min; add pork, cook 5 min until browning"
-              of:
-                - "3 tbsp peanut oil"
-                - "2 tbsp minced ginger"
-                - "2 pork chops, thinly sliced"
-            - "1 small head Napa or savoy cabbage, shredded"
-            - "2 carrots, shredded"
-        - op: "stir together"
-          of:
-            - "2 tbsp ketchup"
-            - "1/4 cup soy sauce"
-            - "1/4 cup Worcestershire sauce"
-            - "2 tbsp mirin (or a bit of sugar)"
-            - "few drops Tabasco"
-    - "1 bunch scallions, whites only, chopped"
+      - salt
+      - 6 oz dried Chinese egg noodles (or 10 to 12 oz fresh)
+      - 1 tbsp sesame oil
+    - op: add vegetables with salt; cook until soft and dry
+      of:
+      - op: fry ginger 1 min; add pork, cook 5 min until browning
+        of:
+        - 3 tbsp peanut oil
+        - 2 tbsp minced ginger
+        - 2 pork chops, thinly sliced
+      - 1 small head Napa or savoy cabbage, shredded
+      - 2 carrots, shredded
+    - op: stir together
+      of:
+      - 2 tbsp ketchup
+      - 1/4 cup soy sauce
+      - 1/4 cup Worcestershire sauce
+      - 2 tbsp mirin (or a bit of sugar)
+      - few drops Tabasco
+  - 1 bunch scallions, whites only, chopped
 %%
 
 <table class="recipe-grid">
-  <tr><td colspan="2" class="rg-ing">salt</td><td rowspan="3" class="rg-op">boil about 3 min; rinse cold; toss with sesame oil</td><td rowspan="13" class="rg-op">add noodles and sauce; toss until hot</td><td rowspan="14" class="rg-op">top with scallions</td></tr>
+  <tr><td colspan="2" class="rg-ing">salt</td><td rowspan="3" class="rg-op">prepare fresh or dried noodles according to their package until just done; rinse cold; toss with sesame oil</td><td rowspan="13" class="rg-op">add noodles and sauce; toss until hot</td><td rowspan="14" class="rg-op">top with scallions</td></tr>
   <tr><td colspan="2" class="rg-ing">6 oz dried Chinese egg noodles (or 10 to 12 oz fresh)</td></tr>
   <tr><td colspan="2" class="rg-ing">1 tbsp sesame oil</td></tr>
   <tr><td class="rg-ing">3 tbsp peanut oil</td><td rowspan="3" class="rg-op">fry ginger 1 min; add pork, cook 5 min until browning</td><td rowspan="5" class="rg-op">add vegetables with salt; cook until soft and dry</td></tr>
@@ -75,7 +75,7 @@ steps:
 
 ## Instructions
 
-1. Cook the noodles in boiling salted water about 3 minutes, until just done. Drain, rinse under cold water, and toss with the sesame oil.
+1. Prepare the selected fresh or dried noodles according to their package instructions, cooking until just done. Drain, rinse under cold water, and toss with the sesame oil.
 2. Heat the peanut oil in a large skillet over medium-high. Cook the ginger about 1 minute until fragrant, then add the pork and cook about 5 minutes, until no longer pink and browning at the edges.
 3. Add the cabbage and carrots, salt them, and cook until soft, adding splashes of water to prevent sticking.
 4. Meanwhile, mix the ketchup, soy sauce, Worcestershire, mirin, and Tabasco.

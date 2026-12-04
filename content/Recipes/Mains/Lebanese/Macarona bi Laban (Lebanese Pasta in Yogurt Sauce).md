@@ -10,27 +10,27 @@ difficulty: easy
 steps:
   op: Spoon the mint pine nut butter over the sauced pasta; serve immediately
   of:
-    - op: Stir pasta gently into the sauce; loosen with reserved pasta water if too thick
+  - op: Stir pasta gently into the sauce; loosen with reserved pasta water if too thick
+    of:
+    - op: Boil in well-salted water until al dente; reserve 1/2 cup pasta water and drain
       of:
-        - op: Boil in well-salted water until al dente; reserve 1/2 cup pasta water and drain
-          of:
-            - 400g short pasta (penne, rigatoni, or elbow)
-        - op: Whisk smooth, then heat over medium-low, stirring constantly in one direction, until simmering and slightly thickened, 8 to 10 min
-          of:
-            - 3 cups full-fat plain yogurt, room temperature
-            - 2 to 3 cloves garlic, crushed to a paste with a pinch of salt
-            - 1 tbsp cornstarch dissolved in 2 tbsp cold water
-            - 1/2 tsp salt
-    - op: Melt butter until foaming; toast pine nuts 2 to 3 min until golden; stir in mint off the heat
+      - 400g short pasta (penne, rigatoni, or elbow)
+    - op: Whisk smooth, then heat over medium-low, stirring regularly; avoid a hard boil, until simmering and slightly thickened, 8 to 10 min
       of:
-        - 2 tbsp unsalted butter
-        - 1/4 cup pine nuts
-        - 1 tsp dried mint (or 1 tbsp fresh mint, chopped)
+      - 3 cups full-fat plain yogurt, room temperature
+      - 2 to 3 cloves garlic, crushed to a paste with a pinch of salt
+      - 1 tbsp cornstarch dissolved in 2 tbsp cold water
+      - 1/2 tsp salt
+  - op: Melt butter until foaming; toast pine nuts 2 to 3 min until golden; stir in mint off the heat
+    of:
+    - 2 tbsp unsalted butter
+    - 1/4 cup pine nuts
+    - 1 tsp dried mint (or 1 tbsp fresh mint, chopped)
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-ing">400g short pasta (penne, rigatoni, or elbow)</td><td class="rg-op">Boil in well-salted water until al dente; reserve 1/2 cup pasta water and drain</td><td rowspan="5" class="rg-op">Stir pasta gently into the sauce; loosen with reserved pasta water if too thick</td><td rowspan="8" class="rg-op">Spoon the mint pine nut butter over the sauced pasta; serve immediately</td></tr>
-  <tr><td class="rg-ing">3 cups full-fat plain yogurt, room temperature</td><td rowspan="4" class="rg-op">Whisk smooth, then heat over medium-low, stirring constantly in one direction, until simmering and slightly thickened, 8 to 10 min</td></tr>
+  <tr><td class="rg-ing">3 cups full-fat plain yogurt, room temperature</td><td rowspan="4" class="rg-op">Whisk smooth, then heat over medium-low, stirring regularly; avoid a hard boil, until simmering and slightly thickened, 8 to 10 min</td></tr>
   <tr><td class="rg-ing">2 to 3 cloves garlic, crushed to a paste with a pinch of salt</td></tr>
   <tr><td class="rg-ing">1 tbsp cornstarch dissolved in 2 tbsp cold water</td></tr>
   <tr><td class="rg-ing">1/2 tsp salt</td></tr>
@@ -67,7 +67,7 @@ steps:
 **Stabilize the yogurt**
 
 2. Whisk the yogurt, garlic paste, cornstarch slurry, and salt together in a medium saucepan until smooth.
-3. Heat over medium-low, stirring constantly in one direction only. Do not stop stirring or the yogurt will break.
+3. Heat gently over medium-low, stirring regularly to distribute the heat; avoid a hard boil.
 4. Once the sauce begins to simmer and thickens slightly, about 8 to 10 minutes, reduce to low heat.
 
 **Combine**
@@ -86,8 +86,8 @@ steps:
 ---
 
 ## Notes
-- Stabilizing the yogurt with cornstarch is essential. Without it, the yogurt will curdle when heated.
-- Stir the yogurt sauce in one consistent direction only. Changing direction encourages breaking.
+- Cornstarch helps stabilize the yogurt sauce in this recipe; gentle heat also helps keep it smooth.
+- The direction of stirring does not matter.
 - Room temperature yogurt heats more evenly than cold yogurt straight from the fridge.
 - Full-fat yogurt is strongly recommended. Low-fat versions are more prone to breaking and produce a thinner sauce.
 - Some versions include cooked ground lamb or beef folded into the pasta before saucing.

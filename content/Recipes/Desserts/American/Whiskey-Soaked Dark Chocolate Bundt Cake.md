@@ -1,6 +1,6 @@
 ---
 tags: [american, north-american, cake, baked, untested]
-total_time: 1 hour 30 mins
+total_time: about 1 hour 30 mins preparation and baking, plus 15 mins before unmolding and cooling completely afterward
 yield: 10 to 12 servings
 difficulty: medium
 ---
@@ -11,37 +11,37 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - "Preheat oven to 325°F"
-  - "Grease and flour a 10-cup Bundt pan"
+- Preheat oven to 325°F
+- Grease and flour a 10-cup Bundt pan
 steps:
-  op: "cool on rack 15 min; unmold; sprinkle warm cake with whiskey; cool; dust with confectioners' sugar"
+  op: cool on rack 15 min; unmold; sprinkle warm cake with whiskey; cool completely; dust with confectioners' sugar
   of:
-    - op: "bake about 1 hour 10 min until a tester comes out clean"
+  - op: bake about 1 hour 10 min until a tester comes out clean
+    of:
+    - op: on low, add whiskey mixture and flour alternately in thirds, ending with whiskey
       of:
-        - op: "on low, add whiskey mixture and flour alternately in thirds, ending with whiskey"
+      - op: beat butter fluffy; beat in sugar, eggs one at a time, then vanilla, soda and chocolate
+        of:
+        - 1 cup (2 sticks) unsalted butter, softened
+        - 2 cups granulated sugar
+        - 3 large eggs
+        - 1 tbsp vanilla extract + 1 tsp baking soda
+        - op: melt and cool
           of:
-            - op: "beat butter fluffy; beat in sugar, eggs one at a time, then vanilla, soda and chocolate"
-              of:
-                - "1 cup (2 sticks) unsalted butter, softened"
-                - "2 cups granulated sugar"
-                - "3 large eggs"
-                - "1 tbsp vanilla extract + 1 tsp baking soda"
-                - op: "melt and cool"
-                  of:
-                    - "5 oz unsweetened chocolate"
-            - op: "dissolve in boiling water to the 1-cup line; add whiskey and salt; cool"
-              of:
-                - "1/4 cup instant espresso powder + 2 tbsp cocoa powder"
-                - "1 cup bourbon, rye or other whiskey"
-                - "1/2 tsp kosher salt"
-            - "2 cups all-purpose flour"
-    - "more whiskey for sprinkling + confectioners' sugar (optional)"
+          - 5 oz unsweetened chocolate
+      - op: dissolve in boiling water to the 1-cup line; add whiskey and salt; cool
+        of:
+        - 1/4 cup instant espresso powder + 2 tbsp cocoa powder
+        - 1 cup bourbon, rye or other whiskey
+        - 1/2 tsp kosher salt
+      - 2 cups all-purpose flour
+  - more whiskey for sprinkling + confectioners' sugar (optional)
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="6">Preheat oven to 325°F</td></tr>
   <tr><td class="rg-setup" colspan="6">Grease and flour a 10-cup Bundt pan</td></tr>
-  <tr><td colspan="2" class="rg-ing">1 cup (2 sticks) unsalted butter, softened</td><td rowspan="5" class="rg-op">beat butter fluffy; beat in sugar, eggs one at a time, then vanilla, soda and chocolate</td><td rowspan="9" class="rg-op">on low, add whiskey mixture and flour alternately in thirds, ending with whiskey</td><td rowspan="9" class="rg-op">bake about 1 hour 10 min until a tester comes out clean</td><td rowspan="10" class="rg-op">cool on rack 15 min; unmold; sprinkle warm cake with whiskey; cool; dust with confectioners&#x27; sugar</td></tr>
+  <tr><td colspan="2" class="rg-ing">1 cup (2 sticks) unsalted butter, softened</td><td rowspan="5" class="rg-op">beat butter fluffy; beat in sugar, eggs one at a time, then vanilla, soda and chocolate</td><td rowspan="9" class="rg-op">on low, add whiskey mixture and flour alternately in thirds, ending with whiskey</td><td rowspan="9" class="rg-op">bake about 1 hour 10 min until a tester comes out clean</td><td rowspan="10" class="rg-op">cool on rack 15 min; unmold; sprinkle warm cake with whiskey; cool completely; dust with confectioners&#x27; sugar</td></tr>
   <tr><td colspan="2" class="rg-ing">2 cups granulated sugar</td></tr>
   <tr><td colspan="2" class="rg-ing">3 large eggs</td></tr>
   <tr><td colspan="2" class="rg-ing">1 tbsp vanilla extract + 1 tsp baking soda</td></tr>

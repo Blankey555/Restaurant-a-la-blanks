@@ -1,8 +1,8 @@
 ---
 tags: [fusion, korean, american, east-asian, north-american, beef, cheese, sandwich, untested]
 prep_time: 15 mins
-total_time: 15 mins
-yield: 1 serving
+total_time: 15 mins preparation plus at least 30 mins marinating and cooking
+yield: 2 large sandwiches
 difficulty: easy
 ---
 
@@ -12,22 +12,25 @@ difficulty: easy
 
 %%recipe-grid-spec
 steps:
-  op: "pile into rolls; top with scallion"
+  op: pile into rolls; top with scallion
   of:
-    - op: "grill or sear in a hot pan until browned (melt cheese on top if pan-cooking)"
+  - op: grill or sear in a hot pan until browned (melt cheese on top if pan-cooking)
+    of:
+    - op: marinate at least 30 min
       of:
-        - op: "marinate at least 30 min"
-          of:
-            - "1 lb thinly cut steak (flank or tenderloin)"
-            - "1 bulb garlic, slivered + 1 green onion, chopped + 1 tsp minced ginger"
-            - "2 tbsp soy sauce + 2 tbsp brown sugar + 2 tbsp toasted sesame oil"
-            - "handful toasted sesame seeds + black pepper"
-        - "1/4 lb sliced provolone (or American)"
-    - "2 big hero rolls"
-    - "1 scallion, chopped"
+      - 1 lb thinly cut steak (flank or tenderloin)
+      - 1 bulb garlic, slivered + 1 green onion, chopped + 1 tsp minced ginger
+      - 2 tbsp soy sauce + 2 tbsp brown sugar + 2 tbsp toasted sesame oil
+      - handful toasted sesame seeds + black pepper
+    - 1/4 lb sliced provolone (or American)
+  - 2 big hero rolls
+  - 1 scallion, chopped
+setup:
+- A little neutral oil for pan cooking; omit if grilling. Makes 2 large sandwiches.
 %%
 
 <table class="recipe-grid">
+  <tr><td class="rg-setup" colspan="4">A little neutral oil for pan cooking; omit if grilling. Makes 2 large sandwiches.</td></tr>
   <tr><td class="rg-ing">1 lb thinly cut steak (flank or tenderloin)</td><td rowspan="4" class="rg-op">marinate at least 30 min</td><td rowspan="5" class="rg-op">grill or sear in a hot pan until browned (melt cheese on top if pan-cooking)</td><td rowspan="7" class="rg-op">pile into rolls; top with scallion</td></tr>
   <tr><td class="rg-ing">1 bulb garlic, slivered + 1 green onion, chopped + 1 tsp minced ginger</td></tr>
   <tr><td class="rg-ing">2 tbsp soy sauce + 2 tbsp brown sugar + 2 tbsp toasted sesame oil</td></tr>
@@ -44,6 +47,7 @@ steps:
 - 1 pound thinly cut steak (flank steak or tenderloin)
 - 1/4 pound sliced provolone cheese (or American if you prefer)
 - 2 big hero rolls
+- Neutral oil, a little for pan cooking (omit if grilling)
 - 1 scallion, chopped
 
 ### For the marinade

@@ -1,6 +1,6 @@
 ---
 tags: [british, european, cheese, broiled, comfort-food, make-ahead, untested]
-total_time: 20 mins
+total_time: about 20 mins active cooking and assembly, plus sauce cooling until spreadable
 yield: 4 servings
 difficulty: easy
 ---
@@ -11,28 +11,28 @@ difficulty: easy
 
 %%recipe-grid-spec
 steps:
-  op: "spread thickly on toast; broil until bubbly"
+  op: spread thickly on toast; broil until bubbly
   of:
-    - op: "melt in cheese over low until smooth; pour out to set"
+  - op: melt in cheese over low until smooth; pour into a wide container and cool until spreadable without running off toast
+    of:
+    - op: whisk in beer and Worcestershire
       of:
-        - op: "whisk in beer and Worcestershire"
+      - op: stir in mustard and cayenne
+        of:
+        - op: cook roux 3 to 5 min until golden
           of:
-            - op: "stir in mustard and cayenne"
-              of:
-                - op: "cook roux 3 to 5 min until golden"
-                  of:
-                    - "2 tbsp butter"
-                    - "2 tbsp flour"
-                - "1 tbsp mustard powder"
-                - "1/2 tsp cayenne"
-            - "3/4 cup strong dark beer, like Guinness"
-            - "2 tbsp Worcestershire sauce"
-        - "1 lb Cheddar, Double Gloucester or other semi-hard cheese, grated"
-    - "4 to 8 pieces lightly toasted bread"
+          - 2 tbsp butter
+          - 2 tbsp flour
+        - 1 tbsp mustard powder
+        - 1/2 tsp cayenne
+      - 3/4 cup strong dark beer, like Guinness
+      - 2 tbsp Worcestershire sauce
+    - 1 lb Cheddar, Double Gloucester or other semi-hard cheese, grated
+  - 4 to 8 pieces lightly toasted bread
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">2 tbsp butter</td><td rowspan="2" class="rg-op">cook roux 3 to 5 min until golden</td><td rowspan="4" class="rg-op">stir in mustard and cayenne</td><td rowspan="6" class="rg-op">whisk in beer and Worcestershire</td><td rowspan="7" class="rg-op">melt in cheese over low until smooth; pour out to set</td><td rowspan="8" class="rg-op">spread thickly on toast; broil until bubbly</td></tr>
+  <tr><td class="rg-ing">2 tbsp butter</td><td rowspan="2" class="rg-op">cook roux 3 to 5 min until golden</td><td rowspan="4" class="rg-op">stir in mustard and cayenne</td><td rowspan="6" class="rg-op">whisk in beer and Worcestershire</td><td rowspan="7" class="rg-op">melt in cheese over low until smooth; pour into a wide container and cool until spreadable without running off toast</td><td rowspan="8" class="rg-op">spread thickly on toast; broil until bubbly</td></tr>
   <tr><td class="rg-ing">2 tbsp flour</td></tr>
   <tr><td colspan="2" class="rg-ing">1 tbsp mustard powder</td></tr>
   <tr><td colspan="2" class="rg-ing">1/2 tsp cayenne</td></tr>
@@ -57,7 +57,7 @@ steps:
 
 1. Melt the butter in a saucepan over medium heat and stir in the flour. Cook 3 to 5 minutes, stirring, until golden and fragrant.
 2. Stir in the mustard and cayenne, then whisk in the beer and Worcestershire.
-3. Once smooth, lower the heat and stir in the cheese until melted and smooth. Pour into a wide container to set.
+3. Once smooth, lower the heat and stir in the cheese until melted and smooth. Pour into a wide container and let cool until thick enough to spread in a layer on toast without running off. Cooling time varies with container depth and room temperature.
 4. Spread thickly on the toast and broil until bubbling and the toast edges are crisp. Serve immediately.
 
 ## Notes

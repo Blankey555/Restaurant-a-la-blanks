@@ -9,27 +9,27 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - Chill a coupe glass
+- Chill a coupe glass
 steps:
   op: stir with ice 30 seconds; strain into the chilled coupe; garnish with olives on a pick
   of:
-    - 2 oz vodka
-    - op: "infuse refrigerated 2 to 3 days, tasting daily; strain through a coffee filter; use ¾ oz"
+  - 2 oz vodka
+  - op: infuse refrigerated 2 to 3 days, tasting daily; strain through a coffee filter; use ¾ oz
+    of:
+    - 1 bottle (375 ml) dry vermouth
+    - 2 to 3 parmesan rinds, shredded or cubed
+    - 3 strips lemon peel
+    - 'optional: a few shavings of fresh parmesan if flavor is mellow'
+  - op: steep refrigerated overnight at minimum; strain through a coffee filter; use 1 to 2 barspoons
+    of:
+    - op: mash into a rough paste
       of:
-        - 1 bottle (375 ml) dry vermouth
-        - 2 to 3 parmesan rinds, shredded or cubed
-        - 3 strips lemon peel
-        - "optional: a few shavings of fresh parmesan if flavor is mellow"
-    - op: "steep overnight at minimum; strain through a coffee filter; use 1 to 2 barspoons"
-      of:
-        - op: mash into a rough paste
-          of:
-            - 2 to 3 anchovy fillets
-            - 1 small garlic clove, minced
-            - cracked black pepper
-            - squeeze of fresh lemon juice
-        - 2 oz high-proof vodka
-    - "½ oz olive brine"
+      - 2 to 3 anchovy fillets
+      - 1 small garlic clove, minced
+      - cracked black pepper
+      - squeeze of fresh lemon juice
+    - 2 oz high-proof vodka
+  - ½ oz olive brine
 %%
 
 <table class="recipe-grid">
@@ -39,7 +39,7 @@ steps:
   <tr><td colspan="2" class="rg-ing">2 to 3 parmesan rinds, shredded or cubed</td></tr>
   <tr><td colspan="2" class="rg-ing">3 strips lemon peel</td></tr>
   <tr><td colspan="2" class="rg-ing">optional: a few shavings of fresh parmesan if flavor is mellow</td></tr>
-  <tr><td class="rg-ing">2 to 3 anchovy fillets</td><td rowspan="4" class="rg-op">mash into a rough paste</td><td rowspan="5" class="rg-op">steep overnight at minimum; strain through a coffee filter; use 1 to 2 barspoons</td></tr>
+  <tr><td class="rg-ing">2 to 3 anchovy fillets</td><td rowspan="4" class="rg-op">mash into a rough paste</td><td rowspan="5" class="rg-op">steep refrigerated overnight at minimum; strain through a coffee filter; use 1 to 2 barspoons</td></tr>
   <tr><td class="rg-ing">1 small garlic clove, minced</td></tr>
   <tr><td class="rg-ing">cracked black pepper</td></tr>
   <tr><td class="rg-ing">squeeze of fresh lemon juice</td></tr>
@@ -66,7 +66,7 @@ steps:
 ### Instructions
 1. Add the parmesan rind and lemon peel to the vermouth. Shredding or cubing the rind speeds extraction significantly.
 2. Refrigerate for 2 to 3 days, tasting daily. The vermouth will turn cloudy and take on salt and umami.
-3. If the flavor is mellow, add a few shavings of fresh parmesan. Fresh cheese has more surface area and more active flavor compounds than an old rind.
+3. If the flavor is mellow, add a few shavings of fresh parmesan. Fresh shavings are a tasting preference here for a stronger cheese flavor.
 4. Strain through a coffee filter when the flavor is where you want it. Refrigerate.
 
 ---
@@ -82,7 +82,7 @@ steps:
 
 ### Instructions
 1. Mash the anchovies with the garlic, black pepper, and lemon juice into a rough paste.
-2. Add the vodka. Stir, cover, and let sit overnight at minimum. An extra day deepens it further; there is no need to strain early.
+2. Add the vodka. Stir, cover, and refrigerate overnight at minimum. An extra day deepens it further; there is no need to strain early.
 3. Strain through a coffee filter into a small dropper bottle or jar. Refrigerate.
 
 ---
@@ -107,5 +107,5 @@ steps:
 - The tincture is potent. Start at 1 barspoon and adjust upward. It should read as savory depth, not fish.
 - Shortcut comparison: good caesar dressing strained through a coffee filter yields a cloudy, intense liquid that can approximate both the vermouth and tincture in one product. It lacks the vermouth's dryness and alcohol but is worth testing side by side to decide whether building the components is worth the lead time.
 - Old parmesan rinds extract mellow. Supplement with fresh shavings rather than extending the infusion time.
-- Both components keep refrigerated for several weeks.
+- Both components keep refrigerated for several weeks. [Storage claim unverified; not independently validated.]
 - Inspired by the Girl Dinner cocktail: vodka, lemon parmesan vermouth, caesar salad tincture, olive brine, olives.

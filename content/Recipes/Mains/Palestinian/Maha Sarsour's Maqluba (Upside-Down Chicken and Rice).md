@@ -10,31 +10,31 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - "Salt the eggplant half-moons and rest 30 minutes; press dry before frying"
-  - "Season the chicken with salt, pepper, cumin, cloves, cardamom, and bay, ideally the day before"
+- Salt the eggplant half-moons and rest 30 minutes; press dry before frying
+- Season the chicken with salt, pepper, cumin, cloves, cardamom, and bay, ideally the day before
 steps:
-  op: "rest 5 min; lift the pot; scatter fried pine nuts; serve with yogurt and chopped salad"
+  op: rest 5 min; lift the pot; scatter fried pine nuts; serve with yogurt and chopped salad
   of:
-    - op: "invert the pot onto a large serving dish in one smooth motion"
+  - op: invert the pot onto a large serving dish in one smooth motion
+    of:
+    - op: layer chicken skin-down, then vegetables, then rice; add 4 cups broth to rice level; boil, then medium-low 30 min, stirring the top rice at 10 and 20
       of:
-        - op: "layer chicken skin-down, then vegetables, then rice; add 4 cups broth to rice level; boil, then medium-low 30 min, stirring the top rice at 10 and 20"
-          of:
-            - op: "boil with onion, salt, and 4.5 cups water; simmer 20 min; drain, keep the broth"
-              of:
-                - "3.5 lb bone-in chicken pieces, seasoned"
-                - "1 small onion in wedges"
-            - op: "fry in batches until browned; drain on paper towels"
-              of:
-                - "3 to 5 carrots + 1 potato, sliced"
-                - "1/2 head cauliflower florets + 1 lb eggplant"
-            - op: "brown vermicelli 2 min in 2.5 tbsp oil; add soaked rice 4 min; add spices and garlic until fragrant"
-              of:
-                - "3/4 cup broken vermicelli noodles"
-                - "2.5 cups long-grain rice, soaked 10 min and drained"
-                - "turmeric, cinnamon, allspice, cloves, Sazon (optional), 3 garlic cloves"
-    - op: "fry in 2 tbsp oil about 1 minute until browned"
-      of:
-        - "1/3 cup pine nuts"
+      - op: boil with onion, salt, and 4.5 cups water; simmer 20 min; drain, keep the broth
+        of:
+        - 3.5 lb bone-in chicken pieces, seasoned
+        - 1 small onion in wedges
+      - op: fry in batches until browned; drain on paper towels
+        of:
+        - 3 to 5 carrots + 1 potato, sliced
+        - 1/2 head cauliflower florets + 1 lb eggplant
+      - op: brown vermicelli 2 min in 2.5 tbsp oil; add soaked rice 4 min; add spices and garlic until fragrant
+        of:
+        - 3/4 cup broken vermicelli noodles
+        - 2.5 cups long-grain rice, soaked 10 min and drained
+        - turmeric, cinnamon, allspice, cloves, Sazon (optional), 3 garlic cloves
+  - op: fry in 2 tbsp oil about 1 minute until browned
+    of:
+    - 1/3 cup pine nuts
 %%
 
 <table class="recipe-grid">
@@ -66,7 +66,7 @@ steps:
 - 3 to 5 medium carrots, 2-or-3-inch pieces
 - 1 medium potato, ½-inch slices
 - ½ medium-head cauliflower, in florets
-- ¾ cup broken vermicelli noodles (see note)
+- ¾ cup broken vermicelli noodles
 - 1 teaspoon ground turmeric
 - ¾ teaspoon ground cinnamon
 - ½ teaspoon ground allspice

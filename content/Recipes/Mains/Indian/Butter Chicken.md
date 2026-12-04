@@ -10,32 +10,32 @@ difficulty: medium
 
 %%recipe-grid-spec
 steps:
-  op: "add almonds (optional); cook 5 min more; off heat, garnish with cilantro"
+  op: add almonds (optional); cook 5 min more; off heat, garnish with cilantro
   of:
-    - op: "stir in; simmer 10 to 15 min until chicken is cooked through"
+  - op: stir in; simmer 10 to 15 min; check thickest chicken reaches 165°F, avoiding bone; continue if needed
+    of:
+    - op: add chicken and marinade; cook 5 min; add stock; boil, then simmer uncovered about 30 min
       of:
-        - op: "add chicken and marinade; cook 5 min; add stock; boil, then simmer uncovered about 30 min"
+      - op: marinate, covered and refrigerated, up to 1 day
+        of:
+        - op: whisk together
           of:
-            - op: "marinate, covered and refrigerated, up to 1 day"
-              of:
-                - op: "whisk together"
-                  of:
-                    - "1.5 cups full-fat Greek yogurt + 2 tbsp lemon juice"
-                    - "1.5 tbsp turmeric + 2 tbsp ground cumin + 1 tbsp garam masala"
-                - "3 lb bone-in chicken thighs"
-            - op: "cook onions translucent in foaming butter and oil; add garlic, ginger, cumin seeds until browning; add cinnamon, tomatoes, chiles, salt 10 min"
-              of:
-                - "1/4 lb butter + 4 tsp neutral oil"
-                - "2 yellow onions, diced"
-                - "4 garlic cloves + 3 tbsp ginger + 1 tbsp cumin seeds"
-                - "1 cinnamon stick + 2 tomatoes + 2 red chiles, seeded"
-            - "2/3 cup chicken stock"
-        - "1.5 cups cream + 1.5 tsp tomato paste"
-    - "3 tbsp ground almonds (optional)"
+          - 1.5 cups full-fat Greek yogurt + 2 tbsp lemon juice
+          - 1.5 tbsp turmeric + 2 tbsp ground cumin + 1 tbsp garam masala
+        - 3 lb bone-in chicken thighs
+      - op: cook onions translucent in foaming butter and oil; add garlic, ginger, cumin seeds until browning; add cinnamon, tomatoes, chiles, salt 10 min
+        of:
+        - 1/4 lb butter + 4 tsp neutral oil
+        - 2 yellow onions, diced
+        - 4 garlic cloves + 3 tbsp ginger + 1 tbsp cumin seeds
+        - 1 cinnamon stick + 2 tomatoes + 2 red chiles, seeded
+      - 2/3 cup chicken stock
+    - 1.5 cups cream + 1.5 tsp tomato paste
+  - 3 tbsp ground almonds (optional)
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">1.5 cups full-fat Greek yogurt + 2 tbsp lemon juice</td><td rowspan="2" class="rg-op">whisk together</td><td rowspan="3" class="rg-op">marinate, covered and refrigerated, up to 1 day</td><td rowspan="8" class="rg-op">add chicken and marinade; cook 5 min; add stock; boil, then simmer uncovered about 30 min</td><td rowspan="9" class="rg-op">stir in; simmer 10 to 15 min until chicken is cooked through</td><td rowspan="10" class="rg-op">add almonds (optional); cook 5 min more; off heat, garnish with cilantro</td></tr>
+  <tr><td class="rg-ing">1.5 cups full-fat Greek yogurt + 2 tbsp lemon juice</td><td rowspan="2" class="rg-op">whisk together</td><td rowspan="3" class="rg-op">marinate, covered and refrigerated, up to 1 day</td><td rowspan="8" class="rg-op">add chicken and marinade; cook 5 min; add stock; boil, then simmer uncovered about 30 min</td><td rowspan="9" class="rg-op">stir in; simmer 10 to 15 min; check thickest chicken reaches 165°F, avoiding bone; continue if needed</td><td rowspan="10" class="rg-op">add almonds (optional); cook 5 min more; off heat, garnish with cilantro</td></tr>
   <tr><td class="rg-ing">1.5 tbsp turmeric + 2 tbsp ground cumin + 1 tbsp garam masala</td></tr>
   <tr><td colspan="2" class="rg-ing">3 lb bone-in chicken thighs</td></tr>
   <tr><td colspan="2" class="rg-ing">1/4 lb butter + 4 tsp neutral oil</td><td rowspan="4" class="rg-op">cook onions translucent in foaming butter and oil; add garlic, ginger, cumin seeds until browning; add cinnamon, tomatoes, chiles, salt 10 min</td></tr>
@@ -78,5 +78,5 @@ steps:
 3. Add the garlic, ginger and cumin seeds, and cook until the onions start to brown.
 4. Add the cinnamon stick, tomatoes, chiles and salt, and cook until the chiles are soft, about 10 minutes.
 5. Add the chicken and marinade to the pan, and cook for 5 minutes, then add the chicken stock. Bring the mixture to a boil, then lower the heat and simmer, uncovered, for approximately 30 minutes.
-6. Stir in the cream and tomato paste, and simmer until the chicken is cooked through, approximately 10 to 15 minutes.
+6. Stir in the cream and tomato paste, and simmer until the chicken is cooked through, approximately 10 to 15 minutes. Check the thickest part of the chicken reaches 165°F with a food thermometer, avoiding bone; continue cooking if needed.
 7. Add the almonds, if using, cook for an additional 5 minutes and remove from the heat. Garnish with the cilantro leaves.

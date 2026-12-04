@@ -1,6 +1,6 @@
 ---
 tags: [armenian, middle-eastern, boereg, lamb, beef, baked, party, freezer-friendly, homebrew, mastered]
-cook_time: 20 mins
+cook_time: 35 to 45 mins for the filling, plus 20 mins baking; cooling and assembly additional
 yield: about 30 triangles
 difficulty: medium
 ---
@@ -11,29 +11,29 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - Preheat oven to 375°F
-  - Keep phyllo between two slightly dampened dish towels; work one sheet at a time
+- Preheat oven to 375°F
+- Keep phyllo between two slightly dampened dish towels; work one sheet at a time
 steps:
-  op: "bake 375°F 20 min until light golden brown; serve hot"
+  op: bake 375°F 20 min until light golden brown; serve hot
   of:
-    - op: "butter each sheet, fold in half lengthwise; spoonful of filling at bottom; fold sides over; fold up in triangles; seam down on buttered pan; brush tops, sprinkle sesame if desired"
+  - op: butter each sheet, fold in half lengthwise; spoonful of filling at bottom; fold sides over; fold up in triangles; seam down on buttered pan; brush tops, sprinkle sesame if desired
+    of:
+    - op: cool; mix in lightly
       of:
-        - op: "cool; mix in lightly"
+      - op: add and shut flame
+        of:
+        - op: cook 15 min more on low
           of:
-            - op: "add and shut flame"
-              of:
-                - op: "cook 15 min more on low"
-                  of:
-                    - op: "cook over moderate heat until water is absorbed, 20 to 30 min, breaking up clusters"
-                      of:
-                        - "1/2 lb lean ground lamb + 1/2 lb ground beef"
-                        - 1/2 cup water
-                    - 1 cup minced onions
-                    - 2 tbsp butter
-                - "1 tsp salt + 1/4 tsp black pepper + 1/4 tsp ground allspice"
-                - 1/4 cup minced parsley
-            - 1 tbsp flour or 2 tbsp bread crumbs
-        - "1 lb phyllo dough + 1.5 cups clarified butter, melted"
+          - op: cook over moderate heat until water is absorbed, 20 to 30 min, breaking up clusters
+            of:
+            - 1/2 lb lean ground lamb + 1/2 lb ground beef
+            - 1/2 cup water
+          - 1 cup minced onions
+          - 2 tbsp butter
+        - 1 tsp salt + 1/4 tsp black pepper + 1/4 tsp ground allspice
+        - 1/4 cup minced parsley
+      - 1 tbsp flour or 2 tbsp bread crumbs
+    - 1 lb phyllo dough + 1.5 cups clarified butter, melted
 %%
 
 <table class="recipe-grid">
@@ -73,7 +73,7 @@ steps:
 3. Remove the dough from its plastic wrapper, unfold onto one towel and cover with the other towel. Work quickly, one sheet at a time, and keep remaining sheets always covered.
 4. Place one sheet down flat, brush surface with melted butter and fold over in half lengthwise. Place a spoonful of the filling at the bottom center of the strip and bring both sides over to cover the filling.
 5. Fold from the bottom up to the top in a triangular fold. Place on buttered baking pan, seam side down and brush top with melted butter. Sprinkle with sesame seeds if desired.
-6. Bake in preheated 375 degree oven for twenty minutes or until a light golden brown. Serve hot.
+6. Bake in preheated 375°F oven for twenty minutes or until a light golden brown. Serve hot.
 
 ## Notes
 

@@ -12,25 +12,27 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - "Wash and cut the potatoes into large chunks; cut the cauliflower into florets; remove the skins from the garlic head"
+- Wash and cut the potatoes into large chunks; cut the cauliflower into florets; remove the skins from the garlic head
+- 'Make-ahead reheating: stove or microwave to 165°F throughout; preheated slow cooker only for holding at 140°F or above.'
 steps:
-  op: "mash the drained vegetables with butter and the garlic mash; add milk and mash to the desired consistency; add more salt, then sprinkle with parsley, pepper, and a pat of butter to serve"
+  op: mash the drained vegetables with butter and the garlic mash; add milk and mash to the desired consistency; add more salt, then sprinkle with parsley, pepper, and a pat of butter to serve
   of:
-    - op: "boil covered about 20 min, until the potatoes are fork-tender; drain and return to the pot"
-      of:
-        - "2 pounds russet or yellow potatoes, cut into large chunks"
-        - "1 medium head cauliflower, cut into florets"
-        - "4 cups chicken or vegetable broth"
-        - "1 teaspoon salt + 2 garlic cloves"
-    - op: "broil 5 to 7 min, until the edges just start to brown; mince into a mash"
-      of:
-        - "7 to 8 garlic cloves (from the head of garlic)"
-        - "1 tbsp olive oil + dash of salt and black pepper"
-    - "4 tbsp butter + 3/4 cup whole milk"
+  - op: boil covered about 20 min, until the potatoes are fork-tender; drain and return to the pot
+    of:
+    - 2 pounds russet or yellow potatoes, cut into large chunks
+    - 1 medium head cauliflower, cut into florets
+    - 4 cups chicken or vegetable broth
+    - 1 teaspoon salt + 2 garlic cloves
+  - op: broil 5 to 7 min, until the edges just start to brown; mince into a mash
+    of:
+    - 7 to 8 garlic cloves (from the head of garlic)
+    - 1 tbsp olive oil + dash of salt and black pepper
+  - 4 tbsp butter + 3/4 cup whole milk
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="3">Wash and cut the potatoes into large chunks; cut the cauliflower into florets; remove the skins from the garlic head</td></tr>
+  <tr><td class="rg-setup" colspan="3">Make-ahead reheating: stove or microwave to 165°F throughout; preheated slow cooker only for holding at 140°F or above.</td></tr>
   <tr><td class="rg-ing">2 pounds russet or yellow potatoes, cut into large chunks</td><td rowspan="4" class="rg-op">boil covered about 20 min, until the potatoes are fork-tender; drain and return to the pot</td><td rowspan="7" class="rg-op">mash the drained vegetables with butter and the garlic mash; add milk and mash to the desired consistency; add more salt, then sprinkle with parsley, pepper, and a pat of butter to serve</td></tr>
   <tr><td class="rg-ing">1 medium head cauliflower, cut into florets</td></tr>
   <tr><td class="rg-ing">4 cups chicken or vegetable broth</td></tr>
@@ -65,5 +67,5 @@ steps:
 
 ## Notes
 
-- Make ahead a day in advance and reheat gently on the stove or in the microwave, loosening with a splash of milk or broth if it thickens. For a potluck, reheat in a slow cooker on warm.
+- Make ahead a day in advance. Reheat on the stove or in the microwave to 165°F throughout, stirring and checking with a food thermometer; loosen with milk or broth if needed. For a potluck, transfer the hot mash to a preheated slow cooker and hold at 140°F or above. Use the slow cooker for holding, not reheating.
 - Instant Pot version: cook the potatoes and cauliflower with 2 cups broth on high pressure for 10 minutes, then natural-release 5 minutes followed by a quick release, while roasting the garlic under the broiler as above. Lift the vegetables out with a slotted spoon rather than draining, so you can use the broth in place of milk or butter for a dairy-free version.

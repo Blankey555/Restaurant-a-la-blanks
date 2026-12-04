@@ -18,42 +18,42 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - "Preheat oven to 325°F"
+- Preheat oven to 325°F
 steps:
-  op: "plate; top with pomegranate seeds, cilantro, pistachios, flaky salt"
+  op: plate; top with pomegranate seeds, cilantro, pistachios, flaky salt
   of:
-    - op: "season sauce with salt, vinegar, molasses; glaze shanks in it"
+  - op: season sauce with salt, vinegar, molasses; glaze shanks in it
+    of:
+    - op: remove shanks; cool liquid 15 min, skim fat; reduce about 20 min
       of:
-        - op: "remove shanks; cool liquid 15 min, skim fat; reduce about 20 min"
+      - op: return lamb; add remaining stock and juice; boil; bake covered 2 to 2 1/2 hours
+        of:
+        - op: brown about 3 min per side in batches; set aside
           of:
-            - op: "return lamb; add remaining stock and juice; boil; bake covered 2 to 2 1/2 hours"
+          - 6 lamb shanks, about 1 lb each
+          - sea salt
+          - grapeseed or canola oil
+        - op: add 1 cup stock; boil until syrupy, 3 min, scraping
+          of:
+          - op: add spices; cook 1 min
+            of:
+            - op: cook with salt until translucent, 5 min
               of:
-                - op: "brown about 3 min per side in batches; set aside"
-                  of:
-                    - "6 lamb shanks, about 1 lb each"
-                    - "sea salt"
-                    - "grapeseed or canola oil"
-                - op: "add 1 cup stock; boil until syrupy, 3 min, scraping"
-                  of:
-                    - op: "add spices; cook 1 min"
-                      of:
-                        - op: "cook with salt until translucent, 5 min"
-                          of:
-                            - "6 cups chopped yellow onions"
-                            - "scant 1/2 cup sliced garlic"
-                            - "1/4 cup grated fresh ginger"
-                        - "1 1/2 tbsp ras el hanout"
-                        - "2 tsp saffron threads"
-                        - "1 tsp ground ginger"
-                        - "1 tsp ground black pepper"
-                    - "6 cups chicken stock or water"
-                - "4 cups pomegranate juice"
-            - "1 tbsp red wine vinegar"
-            - "2 tsp pomegranate molasses or grenadine"
-    - "seeds of 1 pomegranate"
-    - "1/4 cup cilantro, chopped"
-    - "1/4 cup pistachios, chopped"
-    - "flaky salt"
+              - 6 cups chopped yellow onions
+              - scant 1/2 cup sliced garlic
+              - 1/4 cup grated fresh ginger
+            - 1 1/2 tbsp ras el hanout
+            - 2 tsp saffron threads
+            - 1 tsp ground ginger
+            - 1 tsp ground black pepper
+          - 6 cups chicken stock or water
+        - 4 cups pomegranate juice
+      - 1 tbsp red wine vinegar
+      - 2 tsp pomegranate molasses; if using grenadine, add gradually and balance sweetness/acidity to taste
+  - seeds of 1 pomegranate
+  - 1/4 cup cilantro, chopped
+  - 1/4 cup pistachios, chopped
+  - flaky salt
 %%
 
 <table class="recipe-grid">
@@ -71,7 +71,7 @@ steps:
   <tr><td colspan="3" class="rg-ing">6 cups chicken stock or water</td></tr>
   <tr><td colspan="4" class="rg-ing">4 cups pomegranate juice</td></tr>
   <tr><td colspan="5" class="rg-ing">1 tbsp red wine vinegar</td></tr>
-  <tr><td colspan="5" class="rg-ing">2 tsp pomegranate molasses or grenadine</td></tr>
+  <tr><td colspan="5" class="rg-ing">2 tsp pomegranate molasses; if using grenadine, add gradually and balance sweetness/acidity to taste</td></tr>
   <tr><td colspan="7" class="rg-ing">seeds of 1 pomegranate</td></tr>
   <tr><td colspan="7" class="rg-ing">1/4 cup cilantro, chopped</td></tr>
   <tr><td colspan="7" class="rg-ing">1/4 cup pistachios, chopped</td></tr>
@@ -93,7 +93,7 @@ steps:
 - 6 cups chicken stock or water
 - 4 cups pomegranate juice
 - 1 tablespoon red wine vinegar
-- 2 teaspoons pomegranate molasses or grenadine
+- 2 teaspoons pomegranate molasses (grenadine is a sweeter alternative; see note)
 - Seeds of 1 medium pomegranate
 - 1/4 cup cilantro, roughly chopped
 - 1/4 cup pistachios, chopped
@@ -113,4 +113,4 @@ steps:
 ## Notes
 
 - Recipe from chef Sameh Wadi.
-- Water can stand in for the chicken stock; grenadine can stand in for pomegranate molasses.
+- Water can stand in for the chicken stock. Grenadine is generally sweeter and less tart than pomegranate molasses, with variation by brand. If using it, add gradually and taste before adding more, then adjust the listed vinegar to balance; it is not an exact flavor equivalent.

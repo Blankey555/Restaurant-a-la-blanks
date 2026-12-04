@@ -1,7 +1,7 @@
 ---
 tags: [italian, european, mediterranean, pork, sausage, pasta, untested]
 total_time: 2 hours
-yield: 3 cups
+yield: about 3 cups sauce, served with 1 pound dried pasta
 difficulty: medium
 ---
 
@@ -73,3 +73,5 @@ steps:
 4. Mix the tomato paste into 1 cup hot water, add to the pan, and cook over very low heat until velvety, dark red and glistening, about 10 minutes. Remove the herb sprigs, season with pepper and taste.
 5. Meanwhile, boil the pasta in salted water until just tender. Reserve 2 cups of the water, drain, and return the pasta to the pot over low heat. Add a ladle of ragù and a splash of water, stir and cook 1 minute; repeat until the pasta is done and seasoned to taste.
 6. Warm a serving bowl with hot pasta water, empty it, add the pasta, top with the rest of the ragù and parsley, and serve at once with cheese on the side.
+
+- The 3-cup yield refers to the sauce alone, not three cups of the finished pasta dish. Portion the pasta to appetite.

@@ -74,4 +74,4 @@ steps:
 - The shallots soften and lightly pickle in the marinade, standing in for the traditional fried-shallot topping. If you want the classic crunch, crisp them in the sesame oil first, but the recipe works without it.
 - Traditional son-in-law eggs are deep-fried before saucing. Skipping the fry trades the blistered skin for a cleaner, jammier egg with the drunk egg flavor profile
 - Beyond 24 hours the whites can turn rubbery and the seasoning can get aggressive. Best between 4 and 24 hours.
-- The marinade can be reused once for a second batch within a few days. Keep refrigerated.
+- The marinade can be reused once for a second batch within a few days. Keep refrigerated. [Storage claim unverified; not independently validated.]

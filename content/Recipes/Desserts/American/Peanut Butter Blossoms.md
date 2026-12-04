@@ -1,6 +1,6 @@
 ---
 tags: [american, north-american, cookie, baked, vegetarian, holiday, untested]
-total_time: 35 mins
+total_time: about 35 mins preparation and baking, plus optional 1 hour chilling if soft, additional batches as needed, and complete cooling
 yield: 60 cookies
 difficulty: easy
 ---
@@ -11,33 +11,33 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - "Preheat oven to 375°F; grease or line a cookie sheet"
+- Preheat oven to 375°F; grease or line a cookie sheet
 steps:
-  op: "press a Kiss into each; bake 2 to 3 min more; cool"
+  op: press a Kiss into each; bake 2 to 3 min more; cool
   of:
-    - op: "roll into 1-inch balls; roll in sugar; bake 6 to 8 min"
+  - op: roll into 1-inch balls; roll in sugar; bake 6 to 8 min
+    of:
+    - op: mix in dry ingredients; chill 1 hour if very soft
       of:
-        - op: "mix in dry ingredients; chill 1 hour if very soft"
+      - op: beat in egg, milk, vanilla
+        of:
+        - op: cream
           of:
-            - op: "beat in egg, milk, vanilla"
-              of:
-                - op: "cream"
-                  of:
-                    - "4 oz (1 stick) butter, room temperature"
-                    - "1/2 cup smooth peanut butter"
-                    - "1/2 cup granulated sugar"
-                    - "1/2 cup light brown sugar"
-                - "1 large egg"
-                - "1 tbsp milk, half-and-half, oat milk or nut milk"
-                - "1 tsp vanilla extract"
-            - op: "sift together"
-              of:
-                - "1 3/4 cups all-purpose flour"
-                - "1 tsp baking soda"
-                - "1/2 tsp salt"
-        - "granulated sugar, for rolling"
-        - "nonstick spray or vegetable oil (optional)"
-    - "5 dozen Hershey's Kisses, unwrapped"
+          - 4 oz (1 stick) butter, room temperature
+          - 1/2 cup smooth peanut butter
+          - 1/2 cup granulated sugar
+          - 1/2 cup light brown sugar
+        - 1 large egg
+        - 1 tbsp milk, half-and-half, oat milk or nut milk
+        - 1 tsp vanilla extract
+      - op: sift together
+        of:
+        - 1 3/4 cups all-purpose flour
+        - 1 tsp baking soda
+        - 1/2 tsp salt
+    - granulated sugar, for rolling
+    - nonstick spray or vegetable oil (optional)
+  - 5 dozen Hershey's Kisses, unwrapped
 %%
 
 <table class="recipe-grid">

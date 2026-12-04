@@ -1,29 +1,29 @@
 ---
 tags: [thai, vietnamese, fusion, southeast-asian, salad, gluten-free, no-cook, weeknight, untested]
 prep_time: 15 mins
-cook_time: 5 mins
-total_time: 20 mins
+cook_time: none
+total_time: about 15 mins
 yield: 4 servings
 difficulty: easy
 ---
-**Source:** https://cooking.nytimes.com/recipes/785873526-heirloom-tomatoes-with-fish-sauce-vinaigrette?unlocked_article_code=1.41A.uoQn.PtCp8r3Ej334
+**Source:** https://cooking.nytimes.com/recipes/785873526-heirloom-tomatoes-with-fish-sauce-vinaigrette
 
 
 %%recipe-grid-spec
 steps:
-  op: "arrange in a shallow bowl; drizzle olive oil, flaky salt, peanuts, and fried shallots; serve immediately"
+  op: arrange in a shallow bowl; drizzle olive oil, flaky salt, peanuts, and fried shallots; serve immediately
   of:
-    - op: "toss gently with kosher salt and pepper"
+  - op: toss gently with kosher salt and pepper
+    of:
+    - op: let garlic and shallot sit in lime juice 2 min; stir in seasonings; whisk in oil until emulsified
       of:
-        - op: "let garlic and shallot sit in lime juice 2 min; stir in seasonings; whisk in oil until emulsified"
-          of:
-            - "2 tsp chopped garlic + 1 tsp chopped shallot"
-            - "1/4 cup fresh lime juice (2 to 3 limes)"
-            - "2 tbsp fish sauce + 2 tbsp sugar or honey"
-            - "salt, pepper, and 1 to 2 Thai chiles (optional)"
-            - 2 tbsp extra-virgin olive oil
-        - "2 lb ripe heirloom tomatoes, cored and cut"
-        - "chopped mint or shiso + cilantro or Thai basil"
+      - 2 tsp chopped garlic + 1 tsp chopped shallot
+      - 1/4 cup fresh lime juice (2 to 3 limes)
+      - 2 tbsp fish sauce + 2 tbsp sugar or honey
+      - salt, pepper, and 1 to 2 Thai chiles (optional)
+      - 2 tbsp extra-virgin olive oil
+    - 2 lb ripe heirloom tomatoes, cored and cut
+    - chopped mint or shiso + cilantro or Thai basil
 %%
 
 <table class="recipe-grid">

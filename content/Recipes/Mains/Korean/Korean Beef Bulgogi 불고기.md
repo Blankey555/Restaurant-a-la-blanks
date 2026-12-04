@@ -1,6 +1,6 @@
 ---
 tags: [korean, east-asian, bbq, beef, make-ahead, freezer-friendly, refined]
-prep_time: 15 minutes plus 2 hours to overnight marinating
+prep_time: 15 minutes plus optional 30 minutes firming in the freezer and 2 hours to overnight marinating
 cook_time: 15 minutes
 yield: 6 servings
 difficulty: easy
@@ -10,25 +10,25 @@ difficulty: easy
 steps:
   op: cook in batches over medium-high heat, 2 to 3 minutes per side until charred; garnish with green onions and sesame seeds
   of:
-    - op: marinate in a zip-lock bag at least 2 hours, up to overnight in the fridge
+  - op: marinate in a zip-lock bag at least 2 hours, up to overnight in the fridge
+    of:
+    - op: optionally freeze about 30 minutes to firm, then slice across the grain into ¼ inch pieces
       of:
-        - op: freeze 30 minutes, then slice across the grain into ¼ inch pieces
-          of:
-            - "1½ lb boneless ribeye steak"
-        - op: combine into a marinade
-          of:
-            - "½ small pear, peeled and grated"
-            - "¼ cup reduced sodium soy sauce"
-            - 2 tbsp brown sugar
-            - 2 tbsp toasted sesame oil
-            - 3 cloves garlic, minced
-            - 1 tbsp fresh ginger, grated
-            - 1 tbsp gochujang
-    - 2 tbsp vegetable oil, divided
+      - 1½ lb boneless ribeye steak
+    - op: combine into a marinade
+      of:
+      - ½ small pear, peeled and grated
+      - ¼ cup reduced sodium soy sauce
+      - 2 tbsp brown sugar
+      - 2 tbsp toasted sesame oil
+      - 3 cloves garlic, minced
+      - 1 tbsp fresh ginger, grated
+      - 1 tbsp gochujang
+  - 2 tbsp vegetable oil, divided
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">1½ lb boneless ribeye steak</td><td class="rg-op">freeze 30 minutes, then slice across the grain into ¼ inch pieces</td><td rowspan="8" class="rg-op">marinate in a zip-lock bag at least 2 hours, up to overnight in the fridge</td><td rowspan="9" class="rg-op">cook in batches over medium-high heat, 2 to 3 minutes per side until charred; garnish with green onions and sesame seeds</td></tr>
+  <tr><td class="rg-ing">1½ lb boneless ribeye steak</td><td class="rg-op">optionally freeze about 30 minutes to firm, then slice across the grain into ¼ inch pieces</td><td rowspan="8" class="rg-op">marinate in a zip-lock bag at least 2 hours, up to overnight in the fridge</td><td rowspan="9" class="rg-op">cook in batches over medium-high heat, 2 to 3 minutes per side until charred; garnish with green onions and sesame seeds</td></tr>
   <tr><td class="rg-ing">½ small pear, peeled and grated</td><td rowspan="7" class="rg-op">combine into a marinade</td></tr>
   <tr><td class="rg-ing">¼ cup reduced sodium soy sauce</td></tr>
   <tr><td class="rg-ing">2 tbsp brown sugar</td></tr>
@@ -59,8 +59,8 @@ steps:
 
 **Slice the beef**
 
-1. Wrap the steak in plastic wrap and freeze for 30 minutes. This firms it up for easier thin slicing.
-2. Unwrap and slice across the grain into ¼-inch thick pieces.
+1. Optionally wrap the steak in plastic wrap and freeze for about 30 minutes to firm it for easier slicing. Skip this if it slices easily or is already thinly sliced.
+2. Remove any wrap and slice across the grain into ¼-inch thick pieces.
 
 **Marinate**
 

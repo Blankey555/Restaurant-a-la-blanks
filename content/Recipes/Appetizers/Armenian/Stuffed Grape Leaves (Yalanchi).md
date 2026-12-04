@@ -1,6 +1,6 @@
 ---
 tags: [armenian, middle-eastern, dolma, vegan, vegetarian, gluten-free, party, make-ahead, mastered]
-cook_time: 1 hour plus 1 hour cooling
+cook_time: 1 hour 30 to 35 minutes (including filling preparation), plus 1 hour cooling
 yield: about 75 stuffed leaves
 difficulty: medium
 ---

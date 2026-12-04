@@ -8,30 +8,30 @@ difficulty: medium
 
 %%recipe-grid-spec
 steps:
-  op: "day 2, remove twine, slice into ¼-inch rounds; optional torch sear (aburi); strain remaining sauce and keep up to 1 month"
+  op: day 2, remove twine, slice into ¼-inch rounds; optional torch sear (aburi); strain remaining sauce and source claims storage up to 1 month (unverified; not independently validated)
   of:
-    - op: "marinate refrigerated in ½ cup strained braising liquid at least 8 hours or overnight (optional soft-boiled eggs in remaining liquid for ramen eggs)"
+  - op: marinate refrigerated in ½ cup strained braising liquid at least 8 hours or overnight (optional soft-boiled eggs in remaining liquid for ramen eggs)
+    of:
+    - op: bring to a boil, skim; simmer on low under drop lid (otoshibuta) 2 hours, turning every 30 minutes; cool slightly
       of:
-        - op: "bring to a boil, skim; simmer on low under drop lid (otoshibuta) 2 hours, turning every 30 minutes; cool slightly"
+      - op: sear all sides in cast iron over high heat until evenly golden, 10 to 15 minutes
+        of:
+        - op: roll into a compact log, tie tightly with butcher twine every ⅓ inch
           of:
-            - op: "sear all sides in cast iron over high heat until evenly golden, 10 to 15 minutes"
-              of:
-                - op: "roll into a compact log, tie tightly with butcher twine every ⅓ inch"
-                  of:
-                    - "1 block pork belly, 2 to 2½ lb, rind removed"
-                - 1 tbsp neutral oil
-            - op: "combine in a heavy pot just large enough to hold the roll"
-              of:
-                - 1 cup sake
-                - 1 cup soy sauce
-                - 2 cups water
-                - "⅔ cup sugar"
-                - 1 Tokyo negi, green part only (or leek or green onions)
-                - 1 inch fresh ginger, unpeeled, cut into 4 slices
+          - 1 block pork belly, 2 to 2½ lb, rind removed
+        - 1 tbsp neutral oil
+      - op: combine in a heavy pot just large enough to hold the roll
+        of:
+        - 1 cup sake
+        - 1 cup soy sauce
+        - 2 cups water
+        - ⅔ cup sugar
+        - 1 Tokyo negi, green part only (or leek or green onions)
+        - 1 inch fresh ginger, unpeeled, cut into 4 slices
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">1 block pork belly, 2 to 2½ lb, rind removed</td><td class="rg-op">roll into a compact log, tie tightly with butcher twine every ⅓ inch</td><td rowspan="2" class="rg-op">sear all sides in cast iron over high heat until evenly golden, 10 to 15 minutes</td><td rowspan="8" class="rg-op">bring to a boil, skim; simmer on low under drop lid (otoshibuta) 2 hours, turning every 30 minutes; cool slightly</td><td rowspan="8" class="rg-op">marinate refrigerated in ½ cup strained braising liquid at least 8 hours or overnight (optional soft-boiled eggs in remaining liquid for ramen eggs)</td><td rowspan="8" class="rg-op">day 2, remove twine, slice into ¼-inch rounds; optional torch sear (aburi); strain remaining sauce and keep up to 1 month</td></tr>
+  <tr><td class="rg-ing">1 block pork belly, 2 to 2½ lb, rind removed</td><td class="rg-op">roll into a compact log, tie tightly with butcher twine every ⅓ inch</td><td rowspan="2" class="rg-op">sear all sides in cast iron over high heat until evenly golden, 10 to 15 minutes</td><td rowspan="8" class="rg-op">bring to a boil, skim; simmer on low under drop lid (otoshibuta) 2 hours, turning every 30 minutes; cool slightly</td><td rowspan="8" class="rg-op">marinate refrigerated in ½ cup strained braising liquid at least 8 hours or overnight (optional soft-boiled eggs in remaining liquid for ramen eggs)</td><td rowspan="8" class="rg-op">day 2, remove twine, slice into ¼-inch rounds; optional torch sear (aburi); strain remaining sauce and source claims storage up to 1 month (unverified; not independently validated)</td></tr>
   <tr><td colspan="2" class="rg-ing">1 tbsp neutral oil</td></tr>
   <tr><td colspan="2" class="rg-ing">1 cup sake</td><td rowspan="6" class="rg-op">combine in a heavy pot just large enough to hold the roll</td></tr>
   <tr><td colspan="2" class="rg-ing">1 cup soy sauce</td></tr>
@@ -111,7 +111,7 @@ steps:
 16. Remove the pork from the bag and cut off all twine with kitchen shears.
 17. Slice crosswise into ¼-inch rounds.
 18. Optional: sear the surface with a kitchen torch until lightly charred (aburi chashu).
-19. Skim and strain the remaining braising sauce. Store in a jar in the fridge for up to 1 month. Use for drizzling, stir-fries, marinades, or ramen eggs.
+19. Skim and strain the remaining braising sauce. Store in a jar in the fridge for up to 1 month. Use for drizzling, stir-fries, marinades, or ramen eggs. [Storage claim unverified; not independently validated.]
 
 ---
 
@@ -129,9 +129,9 @@ steps:
 ---
 
 ## Storage
-- **Fridge:** Up to 7 days
-- **Freezer:** Up to 1 month. Defrost overnight in the fridge before using.
-- **Braising sauce:** Keeps up to 1 month in the fridge. Use for ramen eggs, marinades, and stir-fries.
+- **Fridge:** Up to 7 days [Storage claim unverified; not independently validated.]
+- **Freezer:** Up to 1 month. Defrost overnight in the fridge before using. [Storage claim unverified; not independently validated.]
+- **Braising sauce:** Keeps up to 1 month in the fridge. Use for ramen eggs, marinades, and stir-fries. [Storage claim unverified; not independently validated.]
 
 ---
 

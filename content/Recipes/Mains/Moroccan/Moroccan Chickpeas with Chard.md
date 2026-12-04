@@ -1,6 +1,6 @@
 ---
 tags: [moroccan, mediterranean, african, stew, vegan, vegetarian, gluten-free, untested]
-total_time: 2 hours 30 mins
+total_time: about 2 hours 30 mins after soaking, plus overnight soaking or a quick soak (boil 2 mins, stand 1 hour)
 yield: 6 to 8 servings
 difficulty: easy
 ---
@@ -11,29 +11,32 @@ difficulty: easy
 
 %%recipe-grid-spec
 steps:
-  op: "simmer until chard is tender, 5 min; season; garnish with cilantro and fennel fronds"
+  op: simmer until chard is tender, 5 min; season; garnish with cilantro and fennel fronds
   of:
-    - op: "add water to barely cover; simmer partly covered over medium-low 1 1/2 to 2 hours until chickpeas are soft"
+  - op: add water to barely cover; simmer partly covered over medium-low 1 1/2 to 2 hours until chickpeas are soft
+    of:
+    - op: sauté until vegetables start to soften, 10 min
       of:
-        - op: "sauté until vegetables start to soften, 10 min"
-          of:
-            - op: "sauté onion and jalapeño 3 min; add aromatics and spices 2 min; add tomato paste 1 min"
-              of:
-                - "4 tbsp olive oil"
-                - "2 Spanish onions, chopped + 1 large jalapeño, chopped"
-                - "4 garlic cloves, minced + 1 tsp grated ginger"
-                - "2 1/2 tsp kosher salt + 1 tsp turmeric + 1 tsp sweet paprika + 3/4 tsp cinnamon + 1/2 tsp cumin + 1/2 tsp black pepper + pinch cayenne"
-                - "2 tbsp tomato paste"
-            - "1 fennel bulb, diced (fronds reserved)"
-            - "chard stems, sliced 1/2-inch thick"
-            - "2 carrots, diced + 1 large turnip, diced"
-        - "1 lb dried chickpeas, soaked"
-    - "chard leaves, torn (1 very large bunch)"
-    - "1/3 cup diced dried apricots + 2 tbsp chopped preserved lemon"
-    - "1/2 cup chopped cilantro"
+      - op: sauté onion and jalapeño 3 min; add aromatics and spices 2 min; add tomato paste 1 min
+        of:
+        - 4 tbsp olive oil
+        - 2 Spanish onions, chopped + 1 large jalapeño, chopped
+        - 4 garlic cloves, minced + 1 tsp grated ginger
+        - 2 1/2 tsp kosher salt + 1 tsp turmeric + 1 tsp sweet paprika + 3/4 tsp cinnamon + 1/2 tsp cumin + 1/2 tsp black pepper + pinch cayenne
+        - 2 tbsp tomato paste
+      - 1 fennel bulb, diced (fronds reserved)
+      - chard stems, sliced 1/2-inch thick
+      - 2 carrots, diced + 1 large turnip, diced
+    - 1 lb dried chickpeas, soaked
+  - chard leaves, torn (1 very large bunch)
+  - 1/3 cup diced dried apricots + 2 tbsp chopped preserved lemon
+  - 1/2 cup chopped cilantro
+setup:
+- Soak chickpeas overnight, or boil in ample water 2 min, cover off heat 1 hour; drain and rinse before cooking.
 %%
 
 <table class="recipe-grid">
+  <tr><td class="rg-setup" colspan="5">Soak chickpeas overnight, or boil in ample water 2 min, cover off heat 1 hour; drain and rinse before cooking.</td></tr>
   <tr><td class="rg-ing">4 tbsp olive oil</td><td rowspan="5" class="rg-op">sauté onion and jalapeño 3 min; add aromatics and spices 2 min; add tomato paste 1 min</td><td rowspan="8" class="rg-op">sauté until vegetables start to soften, 10 min</td><td rowspan="9" class="rg-op">add water to barely cover; simmer partly covered over medium-low 1 1/2 to 2 hours until chickpeas are soft</td><td rowspan="12" class="rg-op">simmer until chard is tender, 5 min; season; garnish with cilantro and fennel fronds</td></tr>
   <tr><td class="rg-ing">2 Spanish onions, chopped + 1 large jalapeño, chopped</td></tr>
   <tr><td class="rg-ing">4 garlic cloves, minced + 1 tsp grated ginger</td></tr>
@@ -74,6 +77,8 @@ steps:
 
 ## Instructions
 
+Before cooking, drain the soaked chickpeas. For a quick soak, rinse and cover generously with water, bring to a boil for 2 minutes, then remove from the heat, cover and let stand 1 hour. Drain and rinse; use fresh water in the stew.
+
 1. Heat the oil in a large pot over high heat. Sauté onion and jalapeño until limp, 3 minutes. Add garlic, ginger, salt and all the spices and cook until fragrant, about 2 minutes. Add tomato paste and cook 1 minute until darkened but not burnt (lower the heat if it darkens too fast).
 2. Add fennel, chard stems, carrots and turnip and sauté until starting to soften, about 10 minutes. Add the chickpeas and enough water to barely cover.
 3. Bring to a simmer over high heat, then partly cover, reduce to medium-low and simmer 1 1/2 to 2 hours until the chickpeas are soft, adding water as needed to keep it stew-like.
@@ -82,3 +87,5 @@ steps:
 ## Notes
 
 - The source offers quick-soaking the chickpeas as an alternative to soaking overnight.
+
+- Quick-soak method: [University of Maryland Extension](https://extension.umd.edu/resource/cooking-beans).

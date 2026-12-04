@@ -4,29 +4,29 @@ cook_time: 30 to 40 minutes
 difficulty: easy
 ---
 
-*Candied pecans with a stiff, crunchy candy shell. Heavy on cayenne if you like heat. Wing the measurements or follow the guide below.*
+*Candied pecans with a stiff, crunchy candy shell. Heavy on cayenne if you like heat. Adjust to taste, or use [[Sweet-Spicy Candied Pecans]] for measured quantities.*
 
 %%recipe-grid-spec
 setup:
-  - Preheat oven to 300°F
+- Preheat oven to 300°F
 steps:
-  op: "spread in a single layer on parchment; bake 300°F 30 to 40 min, turning once halfway; cool completely on the pan"
+  op: spread in a single layer on parchment; bake 300°F 30 to 40 min, turning once halfway; cool completely on the pan
   of:
-    - op: toss until evenly coated
+  - op: toss until evenly coated
+    of:
+    - op: fold together until fully incorporated
       of:
-        - op: fold together until fully incorporated
-          of:
-            - op: mix well
-              of:
-                - Brown sugar
-                - Cinnamon
-                - Salt
-                - Vanilla extract
-                - Cayenne pepper (generous, to taste)
-            - op: whip 5 to 10 min until very stiff with firm peaks
-              of:
-                - Egg whites
-        - Pecans
+      - op: mix well
+        of:
+        - Brown sugar
+        - Cinnamon
+        - Salt
+        - Vanilla extract
+        - Cayenne pepper (generous, to taste)
+      - op: whip 5 to 10 min until very stiff with firm peaks
+        of:
+        - Egg whites
+    - Pecans
 %%
 
 <table class="recipe-grid">
@@ -66,7 +66,7 @@ steps:
 ---
 
 ## Notes
-- The egg whites are the key. Whip them until stiff peaks hold without collapsing. This is what creates the thick, crunchy candy shell rather than a sticky glaze.
+- This version uses stiffly whipped egg whites. For measured quantities and the tested version, see [[Sweet-Spicy Candied Pecans]].
 - Cayenne is the defining characteristic of this recipe. Be generous.
 - Do not rush the cooling step. The candy hardens fully at room temperature.
 - Store in an airtight container at room temperature for up to two weeks.

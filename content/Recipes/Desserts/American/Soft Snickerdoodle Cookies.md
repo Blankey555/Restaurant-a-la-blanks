@@ -1,8 +1,8 @@
 ---
 tags: [american, north-american, cookie, baked, vegetarian, untested]
 prep_time: 10 mins
-cook_time: 15 mins
-total_time: 25 mins
+cook_time: about 10 mins per batch
+total_time: about 10 mins preparation plus 10 to 15 mins chilling, shaping and 10 mins baking per batch
 yield: 24 servings
 difficulty: easy
 ---
@@ -13,31 +13,31 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - "Preheat oven to 350°F"
+- Preheat oven to 350°F
 steps:
-  op: "place on chilled ungreased sheet; bake 10 min; remove from pan immediately"
+  op: place on chilled ungreased sheet; bake 10 min per batch; remove from pan immediately
   of:
-    - op: "scoop 1-inch balls; roll in cinnamon sugar"
+  - op: scoop 1-inch balls; roll in cinnamon sugar
+    of:
+    - op: chill dough (and cookie sheet) 10 to 15 min
       of:
-        - op: "chill dough (and cookie sheet) 10 to 15 min"
+      - op: blend dry into wet
+        of:
+        - op: mix thoroughly
           of:
-            - op: "blend dry into wet"
-              of:
-                - op: "mix thoroughly"
-                  of:
-                    - "1 cup butter, softened + 1 1/2 cups sugar"
-                    - "1 tsp vanilla extract + 2 large eggs"
-                - op: "combine"
-                  of:
-                    - "2 3/4 cups flour + 2 tsp cream of tartar + 1 tsp baking soda + 1/4 tsp salt"
-        - op: "mix"
+          - 1 cup butter, softened + 1 1/2 cups sugar
+          - 1 tsp vanilla extract + 2 large eggs
+        - op: combine
           of:
-            - "3 tbsp sugar + 3 tsp cinnamon"
+          - 2 3/4 cups flour + 2 tsp cream of tartar + 1 tsp baking soda + 1/4 tsp salt
+    - op: mix
+      of:
+      - 3 tbsp sugar + 3 tsp cinnamon
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="6">Preheat oven to 350°F</td></tr>
-  <tr><td class="rg-ing">1 cup butter, softened + 1 1/2 cups sugar</td><td rowspan="2" class="rg-op">mix thoroughly</td><td rowspan="3" class="rg-op">blend dry into wet</td><td rowspan="3" class="rg-op">chill dough (and cookie sheet) 10 to 15 min</td><td rowspan="4" class="rg-op">scoop 1-inch balls; roll in cinnamon sugar</td><td rowspan="4" class="rg-op">place on chilled ungreased sheet; bake 10 min; remove from pan immediately</td></tr>
+  <tr><td class="rg-ing">1 cup butter, softened + 1 1/2 cups sugar</td><td rowspan="2" class="rg-op">mix thoroughly</td><td rowspan="3" class="rg-op">blend dry into wet</td><td rowspan="3" class="rg-op">chill dough (and cookie sheet) 10 to 15 min</td><td rowspan="4" class="rg-op">scoop 1-inch balls; roll in cinnamon sugar</td><td rowspan="4" class="rg-op">place on chilled ungreased sheet; bake 10 min per batch; remove from pan immediately</td></tr>
   <tr><td class="rg-ing">1 tsp vanilla extract + 2 large eggs</td></tr>
   <tr><td class="rg-ing">2 3/4 cups flour + 2 tsp cream of tartar + 1 tsp baking soda + 1/4 tsp salt</td><td class="rg-op">combine</td></tr>
   <tr><td colspan="3" class="rg-ing">3 tbsp sugar + 3 tsp cinnamon</td><td class="rg-op">mix</td></tr>

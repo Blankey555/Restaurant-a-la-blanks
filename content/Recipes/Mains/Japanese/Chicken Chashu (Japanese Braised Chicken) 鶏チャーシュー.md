@@ -8,31 +8,31 @@ difficulty: medium
 
 %%recipe-grid-spec
 steps:
-  op: "remove twine, slice into ½-inch rounds; optional torch sear; serve over ramen or rice with warmed braising sauce"
+  op: remove twine, slice into ½-inch rounds; optional torch sear; serve over ramen or rice with warmed braising sauce
   of:
-    - op: "cool completely, then marinate in all the braising liquid refrigerated at least 8 hours (optional soft-boiled eggs for ramen eggs)"
+  - op: transfer chicken and braising liquid to shallow containers; refrigerate within 2 hours (1 hour if above 90°F), at 40°F or below; marinate at least 8 hours (optional soft-boiled eggs for ramen eggs)
+    of:
+    - op: boil; cover and simmer 7 to 8 minutes; flip, simmer under drop lid 6 to 7 minutes; baste on medium-high until glossy, about 5 minutes; check center of each roll reaches 165°F; discard aromatics
       of:
-        - op: "boil; cover and simmer 7 to 8 minutes; flip, simmer under drop lid 6 to 7 minutes; baste on medium-high until glossy, about 5 minutes; discard aromatics"
+      - op: sear seam side down 2 minutes, then brown all sides, about 10 minutes total; wipe excess fat, deglaze with the water
+        of:
+        - op: trim, score across the fibers, pound flat; roll tightly skin side out, tie at ½-inch intervals
           of:
-            - op: "sear seam side down 2 minutes, then brown all sides, about 10 minutes total; wipe excess fat, deglaze with the water"
-              of:
-                - op: "trim, score across the fibers, pound flat; roll tightly skin side out, tie at ½-inch intervals"
-                  of:
-                    - 2 large boneless, skin-on chicken thighs (about 210g each)
-                - 2 tsp neutral oil
-                - 1 cup water
-            - op: "stir together seasonings"
-              of:
-                - "½ cup mirin"
-                - "½ cup soy sauce"
-                - "½ cup sake"
-                - 2 tbsp sugar
-            - 5 thin slices fresh ginger, peeled
-            - 2 green onions, cut into 2-inch pieces
+          - 2 large boneless, skin-on chicken thighs (about 210g each)
+        - 2 tsp neutral oil
+        - 1 cup water
+      - op: stir together seasonings
+        of:
+        - ½ cup mirin
+        - ½ cup soy sauce
+        - ½ cup sake
+        - 2 tbsp sugar
+      - 5 thin slices fresh ginger, peeled
+      - 2 green onions, cut into 2-inch pieces
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">2 large boneless, skin-on chicken thighs (about 210g each)</td><td class="rg-op">trim, score across the fibers, pound flat; roll tightly skin side out, tie at ½-inch intervals</td><td rowspan="3" class="rg-op">sear seam side down 2 minutes, then brown all sides, about 10 minutes total; wipe excess fat, deglaze with the water</td><td rowspan="9" class="rg-op">boil; cover and simmer 7 to 8 minutes; flip, simmer under drop lid 6 to 7 minutes; baste on medium-high until glossy, about 5 minutes; discard aromatics</td><td rowspan="9" class="rg-op">cool completely, then marinate in all the braising liquid refrigerated at least 8 hours (optional soft-boiled eggs for ramen eggs)</td><td rowspan="9" class="rg-op">remove twine, slice into ½-inch rounds; optional torch sear; serve over ramen or rice with warmed braising sauce</td></tr>
+  <tr><td class="rg-ing">2 large boneless, skin-on chicken thighs (about 210g each)</td><td class="rg-op">trim, score across the fibers, pound flat; roll tightly skin side out, tie at ½-inch intervals</td><td rowspan="3" class="rg-op">sear seam side down 2 minutes, then brown all sides, about 10 minutes total; wipe excess fat, deglaze with the water</td><td rowspan="9" class="rg-op">boil; cover and simmer 7 to 8 minutes; flip, simmer under drop lid 6 to 7 minutes; baste on medium-high until glossy, about 5 minutes; check center of each roll reaches 165°F; discard aromatics</td><td rowspan="9" class="rg-op">transfer chicken and braising liquid to shallow containers; refrigerate within 2 hours (1 hour if above 90°F), at 40°F or below; marinate at least 8 hours (optional soft-boiled eggs for ramen eggs)</td><td rowspan="9" class="rg-op">remove twine, slice into ½-inch rounds; optional torch sear; serve over ramen or rice with warmed braising sauce</td></tr>
   <tr><td colspan="2" class="rg-ing">2 tsp neutral oil</td></tr>
   <tr><td colspan="2" class="rg-ing">1 cup water</td></tr>
   <tr><td colspan="2" class="rg-ing">½ cup mirin</td><td rowspan="4" class="rg-op">stir together seasonings</td></tr>
@@ -77,11 +77,11 @@ steps:
 9. Add ginger and green onion. Bring to a boil over medium heat.
 10. Cover and simmer over medium-low heat for 7 to 8 minutes.
 11. Flip the chicken and place a drop lid (otoshibuta) directly on the meat. Simmer uncovered for another 6 to 7 minutes.
-12. Increase to medium-high. Baste the chicken with the sauce until it thickens and becomes glossy, about 5 minutes.
+12. Increase to medium-high. Baste the chicken with the sauce until it thickens and becomes glossy, about 5 minutes. Check the center of each roll reaches 165°F on a food thermometer; continue cooking if needed.
 13. Remove and discard the ginger and green onion.
 
 ### Marinate Overnight
-14. Transfer the chicken and all braising liquid to a container. Cool completely, cover, and refrigerate for at least 8 hours. Optional: add peeled soft-boiled eggs to the liquid to make ramen eggs.
+14. Transfer the chicken and braising liquid to shallow containers and refrigerate promptly, within 2 hours of cooking (1 hour if above 90°F). Keep at 40°F or below and marinate for at least 8 hours. Optional: add peeled soft-boiled eggs to the liquid to make ramen eggs.
 
 ### Serve
 15. Remove twine with kitchen shears. Slice crosswise into ½-inch rounds.
@@ -91,8 +91,8 @@ steps:
 ---
 
 ## Storage
-- **Fridge:** Up to 7 days in an airtight container, separate from the marinade.
-- **Freezer:** Up to 1 month. Defrost overnight in the fridge.
+- **Fridge:** Up to 7 days in an airtight container, separate from the marinade. [Storage claim unverified; not independently validated.]
+- **Freezer:** Up to 1 month. Defrost overnight in the fridge. [Storage claim unverified; not independently validated.]
 - **Reheat:** Soak slices in hot braising sauce, add directly to hot ramen, or sear with a kitchen torch.
 
 ---

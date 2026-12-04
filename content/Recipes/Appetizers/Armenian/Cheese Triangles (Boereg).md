@@ -11,22 +11,22 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - Preheat oven to 375°F
-  - Keep phyllo between two slightly dampened dish towels; work one sheet at a time
+- Preheat oven to 375°F
+- Keep phyllo between two slightly dampened dish towels; work one sheet at a time
 steps:
-  op: "bake 375°F 20 to 25 min until golden brown; serve hot"
+  op: bake 375°F 20 to 25 min until golden brown; serve hot
   of:
-    - op: "butter each sheet, fold in half lengthwise; spoonful of filling at bottom; fold sides over; fold up in triangles; seam down on buttered pan; brush tops"
+  - op: butter each sheet, fold in half lengthwise; spoonful of filling at bottom; fold sides over; fold up in triangles; seam down on buttered pan; brush tops
+    of:
+    - op: blend thoroughly with a fork; set aside
       of:
-        - op: "blend thoroughly with a fork; set aside"
-          of:
-            - "1 tbsp cream cheese, room temperature"
-            - "1 lb muenster cheese, coarsely grated"
-            - 3 eggs
-            - 1/2 tsp sugar
-            - 1/4 cup minced parsley or dill
-            - 1 tbsp flour
-        - "1 lb phyllo dough + 1.5 cups clarified butter, melted"
+      - 1 tbsp cream cheese, room temperature
+      - 1 lb muenster cheese, coarsely grated
+      - 3 eggs
+      - 1/2 tsp sugar
+      - 1/4 cup minced parsley or dill
+      - 1 tbsp flour
+    - 1 lb phyllo dough + 1.5 cups clarified butter, melted
 %%
 
 <table class="recipe-grid">
@@ -59,7 +59,7 @@ steps:
 2. Remove the dough from its plastic wrapper, unfold onto one towel and cover with the other towel. Work quickly, one sheet at a time, and keep remaining sheets always covered.
 3. Place one sheet down flat, brush surface with melted butter and fold over in half lengthwise. Place a spoonful of the filling at the bottom center of the strip and bring both sides over to cover the filling.
 4. Fold from the bottom up to the top in triangular folds. Place on buttered baking pan, seam side down and brush top with melted butter.
-5. Bake in preheated 375 degree oven for twenty to twenty-five minutes or until a golden brown. Serve hot.
+5. Bake in preheated 375°F oven for twenty to twenty-five minutes or until a golden brown. Serve hot.
 
 ## Notes
 

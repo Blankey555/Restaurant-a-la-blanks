@@ -1,7 +1,8 @@
 ---
 tags: [american, north-american, baked, holiday, make-ahead, untested]
-cook_time: 20 mins
-total_time: 3 hours
+prep_time: about 20 mins active preparation
+cook_time: about 1 hour bread drying plus 70 to 85 mins baking; vegetables cook during bread drying
+total_time: about 3 hours elapsed, including preparation, bread drying, cooling and baking
 yield: 8 to 10 servings
 difficulty: easy
 ---
@@ -12,27 +13,27 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - "Preheat oven to 250°F; butter a 13x9x2-inch baking dish"
+- Preheat oven to 250°F; butter a 13x9x2-inch baking dish
 steps:
-  op: "bake covered at 350°F to 160°F inside, 35 to 40 min; uncover, bake 35 to 45 min until crisp"
+  op: bake covered at 350°F to 160°F inside, 35 to 40 min; uncover, bake 35 to 45 min until crisp
   of:
-    - op: "fold in egg mixture; transfer to dish"
+  - op: fold in egg mixture; transfer to dish
+    of:
+    - op: toss together; drizzle in broth; cool
       of:
-        - op: "toss together; drizzle in broth; cool"
-          of:
-            - op: "dry on a sheet about 1 hour; cool"
-              of:
-                - "1 lb day-old white bread, torn into 1-inch pieces"
-            - op: "cook in butter over medium-high until starting to brown, about 10 min"
-              of:
-                - "3/4 cup unsalted butter (plus more for dish)"
-                - "2 1/2 cups chopped yellow onions + 1 1/2 cups sliced celery"
-            - "1/2 cup parsley + 2 tbsp sage + 1 tbsp rosemary + 1 tbsp thyme"
-            - "2 tsp Diamond Crystal kosher salt + 1 tsp black pepper"
-            - "1 1/4 cups low-sodium chicken or vegetable broth"
-        - op: "whisk"
-          of:
-            - "2 large eggs + remaining 1 1/4 cups broth"
+      - op: dry on a sheet about 1 hour; cool
+        of:
+        - 1 lb day-old white bread, torn into 1-inch pieces
+      - op: cook in butter over medium-high until starting to brown, about 10 min
+        of:
+        - 3/4 cup unsalted butter (plus more for dish)
+        - 2 1/2 cups chopped yellow onions + 1 1/2 cups sliced celery
+      - 1/2 cup parsley + 2 tbsp sage + 1 tbsp rosemary + 1 tbsp thyme
+      - 2 tsp Diamond Crystal kosher salt + 1 tsp black pepper
+      - 1 1/4 cups low-sodium chicken or vegetable broth
+    - op: whisk
+      of:
+      - 2 large eggs + remaining 1 1/4 cups broth
 %%
 
 <table class="recipe-grid">

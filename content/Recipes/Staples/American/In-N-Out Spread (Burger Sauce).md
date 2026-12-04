@@ -8,20 +8,20 @@ difficulty: easy
 
 %%recipe-grid-spec
 steps:
-  op: "combine in a small bowl; set aside until needed"
+  op: combine in a small bowl; cover and refrigerate until needed
   of:
-    - 1/2 cup mayonnaise
-    - 3 tbsp ketchup
-    - "2 tbsp finely minced white onion"
-    - "1 1/2 tbsp finely minced dill pickle relish"
-    - 3/4 tsp granulated sugar
-    - 1/2 tsp white vinegar
-    - 1/4 tsp yellow mustard
-    - "1/4 tsp paprika + 1/8 tsp salt"
+  - 1/2 cup mayonnaise
+  - 3 tbsp ketchup
+  - 2 tbsp finely minced white onion
+  - 1 1/2 tbsp finely minced dill pickle relish
+  - 3/4 tsp granulated sugar
+  - 1/2 tsp white vinegar
+  - 1/4 tsp yellow mustard
+  - 1/4 tsp paprika + 1/8 tsp salt
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">1/2 cup mayonnaise</td><td rowspan="8" class="rg-op">combine in a small bowl; set aside until needed</td></tr>
+  <tr><td class="rg-ing">1/2 cup mayonnaise</td><td rowspan="8" class="rg-op">combine in a small bowl; cover and refrigerate until needed</td></tr>
   <tr><td class="rg-ing">3 tbsp ketchup</td></tr>
   <tr><td class="rg-ing">2 tbsp finely minced white onion</td></tr>
   <tr><td class="rg-ing">1 1/2 tbsp finely minced dill pickle relish</td></tr>
@@ -45,7 +45,7 @@ steps:
 
 ## Instructions
 
-1. Combine all the ingredients in a small bowl. Set aside until needed.
+1. Combine all the ingredients in a small bowl. Cover and refrigerate until needed.
 
 ## Notes
 

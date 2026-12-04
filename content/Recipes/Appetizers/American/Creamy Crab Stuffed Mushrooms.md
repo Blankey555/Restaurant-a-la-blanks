@@ -3,7 +3,7 @@ tags: [american, north-american, main, seafood, party, comfort-food, homebrew, u
 prep_time: 15 mins
 cook_time: 20 mins
 total_time: 35 mins
-yield: 12 servings
+yield: 12 small stuffed mushroom portions, or 4 portobello mains
 difficulty: easy
 ---
 **Source:** https://www.smalltownwoman.com/quick-creamy-crab-stuffed-mushrooms/
@@ -11,30 +11,32 @@ difficulty: easy
 
 %%recipe-grid-spec
 setup:
-  - Preheat oven to 375°F
+- Preheat oven to 375°F
+- Small-cap method shown. For 4 portobello mains, divide filling among 4 caps and bake longer as needed until tender and browned.
 steps:
   op: Bake 20 minutes, then broil at the last minute to lightly brown tops
   of:
-    - op: Scoop about 1 1/2 tablespoons of filling into each cap
+  - op: Scoop about 1 1/2 tablespoons of filling into each cap
+    of:
+    - op: Spray lightly with oil and arrange cap side down on a baking sheet
       of:
-        - op: Spray lightly with oil and arrange cap side down on a baking sheet
-          of:
-            - 12 medium button or cremini mushrooms, stems removed
-            - olive oil spray
-        - op: Stir together in a large bowl and season with salt and pepper to taste
-          of:
-            - 2 tbsp sour cream
-            - 1/2 cup fresh or panko bread crumbs
-            - 2 garlic cloves, minced
-            - 1/2 tablespoon Worcestershire sauce
-            - 1/2 cup finely chopped green onions
-            - 1/2 cup freshly grated Parmesan cheese
-            - 2-3 tablespoons fresh chopped Italian parsley
-            - 8 oz cooked shelled crab, finely chopped
+      - 12 medium button or cremini mushrooms, stems removed
+      - olive oil spray
+    - op: Stir together in a large bowl and season with salt and pepper to taste
+      of:
+      - 2 tbsp sour cream
+      - 1/2 cup fresh or panko bread crumbs
+      - 2 garlic cloves, minced
+      - 1/2 tablespoon Worcestershire sauce
+      - 1/2 cup finely chopped green onions
+      - 1/2 cup freshly grated Parmesan cheese
+      - 2-3 tablespoons fresh chopped Italian parsley
+      - 8 oz cooked shelled crab, finely chopped
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="4">Preheat oven to 375°F</td></tr>
+  <tr><td class="rg-setup" colspan="4">Small-cap method shown. For 4 portobello mains, divide filling among 4 caps and bake longer as needed until tender and browned.</td></tr>
   <tr><td class="rg-ing">12 medium button or cremini mushrooms, stems removed</td><td rowspan="2" class="rg-op">Spray lightly with oil and arrange cap side down on a baking sheet</td><td rowspan="10" class="rg-op">Scoop about 1 1/2 tablespoons of filling into each cap</td><td rowspan="10" class="rg-op">Bake 20 minutes, then broil at the last minute to lightly brown tops</td></tr>
   <tr><td class="rg-ing">olive oil spray</td></tr>
   <tr><td class="rg-ing">2 tbsp sour cream</td><td rowspan="8" class="rg-op">Stir together in a large bowl and season with salt and pepper to taste</td></tr>
@@ -63,7 +65,7 @@ steps:
 
 ## Instructions
 
-1. Preheat oven to 375 degrees.
+1. Preheat oven to 375°F.
 2. Lightly spray mushrooms with olive oil spray and arrange cap side down on a baking sheet or dish.
 3. In a large bowl, stir sour cream, bread crumbs, garlic, Worcestershire sauce, green onions, Parmesan, parsley, and crab meat. Season with salt and pepper to taste.
 4. Scoop about 1 1/2 tablespoons of the mixture into each mushroom.

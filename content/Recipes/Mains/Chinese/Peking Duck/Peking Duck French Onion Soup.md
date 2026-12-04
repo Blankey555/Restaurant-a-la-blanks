@@ -1,8 +1,8 @@
 ---
 tags: [french, chinese, fusion, european, east-asian, soup, braised, duck, onion, comfort-food, appetizer, gf-adaptable, make-ahead, homebrew, mastered]
 prep_time: 30 mins
-cook_time: 3 to 12 hours
-total_time: 3.5 to 12.5 hours
+cook_time: soup - at least 1 hour onions plus 2 to 12 hours simmering and finishing; stock - 20 to 25 mins roasting plus 3 to 4 hours simmering
+total_time: 30 mins preparation plus soup cooking; homemade stock preparation and cooking are separate and may be done ahead
 yield: 4 servings
 difficulty: medium
 ---
@@ -10,71 +10,75 @@ difficulty: medium
 
 %%recipe-grid-spec
 setup:
-  - Preheat broiler for finishing
+- Preheat broiler for finishing
+- 'Stock cooking is separate: roast 20 to 25 min, then simmer 3 to 4 hours. Measure 5 cups strained stock for the soup; make more if the batch is short.'
 steps:
-  op: "ladle soup into oven-safe bowls, float toast on top, cover generously with grated Gruyère; broil 2 to 4 minutes until bubbling and golden, serve immediately"
+  op: ladle soup into oven-safe bowls, float toast on top, cover generously with grated Gruyère; broil 2 to 4 minutes until bubbling and golden, serve immediately
   of:
-    - op: "add stock, aromatics, and optional add-ins; boil then simmer uncovered 2 to 12 hours, refreshing periodically with splashes of Shaoxing and pinches of five spice; remove bay leaves, stir in 1 tbsp Shaoxing off heat, adjust with red vinegar"
+  - op: add stock, aromatics, and optional add-ins; boil then simmer uncovered 2 to 12 hours, refreshing periodically with splashes of Shaoxing and pinches of five spice; remove bay leaves, stir in 1 tbsp Shaoxing off heat, adjust with red vinegar
+    of:
+    - op: deglaze with 2 tbsp of the Shaoxing and the red vinegar, cook 2 minutes
       of:
-        - op: "deglaze with 2 tbsp of the Shaoxing and the red vinegar, cook 2 minutes"
-          of:
-            - op: "caramelize low and slow in duck fat and olive oil, at least 1 hour, until deeply golden and almost black at the edges"
-              of:
-                - "½ cup rendered Peking duck fat (or unsalted butter)"
-                - 4 tbsp olive oil
-                - 4 yellow onions, thinly sliced
-                - 4 red onions, thinly sliced
-            - "3 tbsp Shaoxing rice wine, divided"
-            - 1 tbsp Chinese red vinegar
-        - op: "simmer stock uncovered 3 to 4 hours until reduced by a third; strain, season lightly with salt (yields 5 cups)"
-          of:
-            - op: "roast at 425°F for 20 to 25 minutes until deeply browned"
-              of:
-                - Roasted Peking duck carcass, bones, and meat scraps
-            - 1 onion, halved
-            - 4 cloves garlic, smashed
-            - 2 inch piece fresh ginger, sliced
-            - 2 star anise
-            - 1 cinnamon stick
-            - 2 tbsp Shaoxing rice wine
-            - 1 tbsp Chinese red vinegar (Zhenjiang)
-            - Cold water to cover
-        - "¼ tsp five spice powder, plus more to taste"
-        - 1 tsp dried thyme
-        - 2 bay leaves
-        - "optional: 1 to 2 packets gelatin, bloomed in 2 tbsp cold water 5 minutes, whisked in near the end"
-        - "optional: 2 tbsp duck and/or veal demi-glace"
-    - op: "brush bread with duck fat or butter, toast until very firm and golden on both sides"
+      - op: caramelize low and slow in duck fat and olive oil, at least 1 hour, until deeply golden and almost black at the edges
+        of:
+        - ½ cup rendered Peking duck fat (or unsalted butter)
+        - 4 tbsp olive oil
+        - 4 yellow onions, thinly sliced
+        - 4 red onions, thinly sliced
+      - 3 tbsp Shaoxing rice wine, divided
+      - 1 tbsp Chinese red vinegar
+    - op: simmer stock uncovered 3 to 4 hours until reduced by a third; strain, season lightly with salt (yield varies; measure out 5 cups for the soup)
       of:
-        - Crusty bread slices
-    - Grated Gruyère
+      - op: roast at 425°F for 20 to 25 minutes until deeply browned
+        of:
+        - Roasted Peking duck carcass, bones, and meat scraps
+      - 1 onion, halved
+      - 4 cloves garlic, smashed
+      - 2 inch piece fresh ginger, sliced
+      - 2 star anise
+      - 1 cinnamon stick
+      - 2 tbsp Shaoxing rice wine
+      - 1 tbsp Chinese red vinegar
+      - Cold water to cover
+    - ¼ tsp five spice powder, plus more to taste
+    - 1 tsp dried thyme
+    - 2 bay leaves
+    - 'optional: 1 to 2 packets gelatin, bloomed in cold water following package ratios and timing, whisked in near the end'
+    - 'optional: 2 tbsp duck and/or veal demi-glace'
+  - op: brush bread with duck fat, butter, or marrow, toast until very firm and golden on both sides
+    of:
+    - Crusty bread slices
+  - Grated Gruyère
 %%
 
 <table class="recipe-grid">
   <tr><td class="rg-setup" colspan="5">Preheat broiler for finishing</td></tr>
+  <tr><td class="rg-setup" colspan="5">Stock cooking is separate: roast 20 to 25 min, then simmer 3 to 4 hours. Measure 5 cups strained stock for the soup; make more if the batch is short.</td></tr>
   <tr><td class="rg-ing">½ cup rendered Peking duck fat (or unsalted butter)</td><td rowspan="4" class="rg-op">caramelize low and slow in duck fat and olive oil, at least 1 hour, until deeply golden and almost black at the edges</td><td rowspan="6" class="rg-op">deglaze with 2 tbsp of the Shaoxing and the red vinegar, cook 2 minutes</td><td rowspan="20" class="rg-op">add stock, aromatics, and optional add-ins; boil then simmer uncovered 2 to 12 hours, refreshing periodically with splashes of Shaoxing and pinches of five spice; remove bay leaves, stir in 1 tbsp Shaoxing off heat, adjust with red vinegar</td><td rowspan="22" class="rg-op">ladle soup into oven-safe bowls, float toast on top, cover generously with grated Gruyère; broil 2 to 4 minutes until bubbling and golden, serve immediately</td></tr>
   <tr><td class="rg-ing">4 tbsp olive oil</td></tr>
   <tr><td class="rg-ing">4 yellow onions, thinly sliced</td></tr>
   <tr><td class="rg-ing">4 red onions, thinly sliced</td></tr>
   <tr><td colspan="2" class="rg-ing">3 tbsp Shaoxing rice wine, divided</td></tr>
   <tr><td colspan="2" class="rg-ing">1 tbsp Chinese red vinegar</td></tr>
-  <tr><td class="rg-ing">Roasted Peking duck carcass, bones, and meat scraps</td><td class="rg-op">roast at 425°F for 20 to 25 minutes until deeply browned</td><td rowspan="9" class="rg-op">simmer stock uncovered 3 to 4 hours until reduced by a third; strain, season lightly with salt (yields 5 cups)</td></tr>
+  <tr><td class="rg-ing">Roasted Peking duck carcass, bones, and meat scraps</td><td class="rg-op">roast at 425°F for 20 to 25 minutes until deeply browned</td><td rowspan="9" class="rg-op">simmer stock uncovered 3 to 4 hours until reduced by a third; strain, season lightly with salt (yield varies; measure out 5 cups for the soup)</td></tr>
   <tr><td colspan="2" class="rg-ing">1 onion, halved</td></tr>
   <tr><td colspan="2" class="rg-ing">4 cloves garlic, smashed</td></tr>
   <tr><td colspan="2" class="rg-ing">2 inch piece fresh ginger, sliced</td></tr>
   <tr><td colspan="2" class="rg-ing">2 star anise</td></tr>
   <tr><td colspan="2" class="rg-ing">1 cinnamon stick</td></tr>
   <tr><td colspan="2" class="rg-ing">2 tbsp Shaoxing rice wine</td></tr>
-  <tr><td colspan="2" class="rg-ing">1 tbsp Chinese red vinegar (Zhenjiang)</td></tr>
+  <tr><td colspan="2" class="rg-ing">1 tbsp Chinese red vinegar</td></tr>
   <tr><td colspan="2" class="rg-ing">Cold water to cover</td></tr>
   <tr><td colspan="3" class="rg-ing">¼ tsp five spice powder, plus more to taste</td></tr>
   <tr><td colspan="3" class="rg-ing">1 tsp dried thyme</td></tr>
   <tr><td colspan="3" class="rg-ing">2 bay leaves</td></tr>
-  <tr><td colspan="3" class="rg-ing">optional: 1 to 2 packets gelatin, bloomed in 2 tbsp cold water 5 minutes, whisked in near the end</td></tr>
+  <tr><td colspan="3" class="rg-ing">optional: 1 to 2 packets gelatin, bloomed in cold water following package ratios and timing, whisked in near the end</td></tr>
   <tr><td colspan="3" class="rg-ing">optional: 2 tbsp duck and/or veal demi-glace</td></tr>
-  <tr><td colspan="3" class="rg-ing">Crusty bread slices</td><td class="rg-op">brush bread with duck fat or butter, toast until very firm and golden on both sides</td></tr>
+  <tr><td colspan="3" class="rg-ing">Crusty bread slices</td><td class="rg-op">brush bread with duck fat, butter, or marrow, toast until very firm and golden on both sides</td></tr>
   <tr><td colspan="4" class="rg-ing">Grated Gruyère</td></tr>
 </table>
+
+
 
 ## Components
 
@@ -95,7 +99,7 @@ steps:
 - 2 star anise
 - 1 cinnamon stick
 - 2 tbsp Shaoxing rice wine
-- 1 tbsp Chinese red vinegar (Zhenjiang/Chinkiang)
+- 1 tbsp Chinese red vinegar
 - Cold water to cover
 - Salt to taste
 
@@ -115,13 +119,18 @@ steps:
 - 4 red onions, thinly sliced
 - ½ cup rendered Peking duck fat (substitute unsalted butter if needed)
 - 4 tbsp olive oil
-- 5 cups duck stock
+- 5 cups duck stock, measured after straining; stock yield varies
 - 3 tbsp Shaoxing rice wine, divided
 - 1 tbsp Chinese red vinegar
 - ¼ tsp five spice powder, plus more to taste during cooking
 - 1 tsp dried thyme
 - 2 bay leaves
 - Salt, black and white pepper, to taste
+
+### Bread and Cheese Topping
+- Crusty bread slices, enough to top the bowls
+- Grated Gruyère, to cover the toast to preference
+- Butter, duck fat, or marrow, as needed for toasting
 
 ### Optional Additions
 - 1 to 2 packets unflavored gelatin, for added body
@@ -151,18 +160,18 @@ steps:
 
 **Bloom and add gelatin (if using)**
 
-7. Pour 2 tbsp cold water into a small bowl. Sprinkle the gelatin evenly over the surface and let it sit undisturbed for 5 minutes until it blooms into a thick, opaque gel. Do not stir during this time. In the final 5 minutes of simmering, spoon a ladleful of hot soup into the bloomed gelatin and whisk to dissolve, then stir the mixture back into the pot.
+7. Bloom the chosen amount of gelatin in cold water using its package liquid ratio and resting instructions. In the final 5 minutes of simmering, spoon a ladleful of hot soup into the bloomed gelatin and whisk to dissolve, then stir the mixture back into the pot.
 
 **Simmer and refresh**
 
-8. Simmer uncovered for at least 1 to 2 hours. You can simmer for 4 to 12 hours, letting it reduce and concentrate, then thin back out with additional stock or water as needed.
+8. Simmer uncovered for at least 2 hours. You can simmer for 4 to 12 hours, letting it reduce and concentrate, then thin back out with additional stock or water as needed.
 9. Every 1 to 2 hours, taste the soup and consider refreshing: add a small splash of Shaoxing wine and a pinch of five spice to keep both aromas present and forward as the soup cooks down. These volatile compounds fade with prolonged heat, so periodic small additions maintain their character without overpowering.
 10. Remove bay leaves. Just before serving, stir in the remaining 1 tbsp Shaoxing wine off the heat.
 11. Taste and adjust seasoning. Add a splash more red vinegar if the soup needs brightness.
 
 **Toast the bread**
 
-12. Butter or brush the bread slices with duck fat and toast in a pan or under the broiler until very firm and golden on both sides.
+12. Spread or brush the bread slices with butter, duck fat, or marrow and toast in a pan or under the broiler until very firm and golden on both sides.
 
 **Broil and serve**
 
@@ -200,3 +209,7 @@ This soup has four variables you can adjust throughout the cook to shape its fin
 - Chinese red vinegar adds depth and slight sweetness rather than sharp acidity. Do not substitute with rice vinegar.
 - Duck fat on the bread ties it directly into the soup and is worth doing if you have it.
 - The stock can be made a day ahead. Refrigerate overnight and skim the solidified fat from the surface before reheating. Save it alongside the rendered roasting fat.
+
+### Ingredient clarification
+
+- Use Chinese red vinegar for the vinegar and Shaoxing rice wine for the wine. They are separate ingredients. The former Zhenjiang/Chinkiang parenthetical was incorrect and has been removed.

@@ -8,31 +8,31 @@ difficulty: medium
 
 %%recipe-grid-spec
 steps:
-  op: "day 2, slice into ¼-inch rounds; optional quick torch sear; drizzle generously with warmed braising sauce"
+  op: day 2, slice into ¼-inch rounds; optional quick torch sear; drizzle generously with warmed braising sauce
   of:
-    - op: "marinate refrigerated in 1 cup strained braising liquid at least 8 hours or overnight"
+  - op: marinate refrigerated in 1 cup strained braising liquid at least 8 hours or overnight
+    of:
+    - op: bring to a boil, skim; simmer on low under drop lid (otoshibuta) 45 to 60 minutes, turning every 15 minutes; reach 145°F; remove from heat and rest at least 3 min before slicing or eating; cool slightly in liquid
       of:
-        - op: "bring to a boil, skim; simmer on low under drop lid (otoshibuta) 45 to 60 minutes, turning every 15 minutes; pull at 145°F, cool slightly in liquid"
+      - op: sear all sides in cast iron over high heat until evenly golden, 8 to 10 minutes
+        of:
+        - op: roll and tie with butcher twine at ½-inch intervals if irregular
           of:
-            - op: "sear all sides in cast iron over high heat until evenly golden, 8 to 10 minutes"
-              of:
-                - op: "roll and tie with butcher twine at ½-inch intervals if irregular"
-                  of:
-                    - "1 boneless pork loin, 2 to 2½ lb"
-                - 1 tbsp neutral oil
-            - op: "combine in a heavy pot just large enough to hold the loin"
-              of:
-                - 1 cup sake
-                - 1 cup soy sauce
-                - 2 cups water
-                - "⅔ cup sugar"
-                - 2 tbsp mirin
-                - 1 Tokyo negi, green part only (or leek or green onions)
-                - 1 inch fresh ginger, unpeeled, cut into 4 slices
+          - 1 boneless pork loin, 2 to 2½ lb
+        - 1 tbsp neutral oil
+      - op: combine in a heavy pot just large enough to hold the loin
+        of:
+        - 1 cup sake
+        - 1 cup soy sauce
+        - 2 cups water
+        - ⅔ cup sugar
+        - 2 tbsp mirin
+        - 1 Tokyo negi, green part only (or leek or green onions)
+        - 1 inch fresh ginger, unpeeled, cut into 4 slices
 %%
 
 <table class="recipe-grid">
-  <tr><td class="rg-ing">1 boneless pork loin, 2 to 2½ lb</td><td class="rg-op">roll and tie with butcher twine at ½-inch intervals if irregular</td><td rowspan="2" class="rg-op">sear all sides in cast iron over high heat until evenly golden, 8 to 10 minutes</td><td rowspan="9" class="rg-op">bring to a boil, skim; simmer on low under drop lid (otoshibuta) 45 to 60 minutes, turning every 15 minutes; pull at 145°F, cool slightly in liquid</td><td rowspan="9" class="rg-op">marinate refrigerated in 1 cup strained braising liquid at least 8 hours or overnight</td><td rowspan="9" class="rg-op">day 2, slice into ¼-inch rounds; optional quick torch sear; drizzle generously with warmed braising sauce</td></tr>
+  <tr><td class="rg-ing">1 boneless pork loin, 2 to 2½ lb</td><td class="rg-op">roll and tie with butcher twine at ½-inch intervals if irregular</td><td rowspan="2" class="rg-op">sear all sides in cast iron over high heat until evenly golden, 8 to 10 minutes</td><td rowspan="9" class="rg-op">bring to a boil, skim; simmer on low under drop lid (otoshibuta) 45 to 60 minutes, turning every 15 minutes; reach 145°F; remove from heat and rest at least 3 min before slicing or eating; cool slightly in liquid</td><td rowspan="9" class="rg-op">marinate refrigerated in 1 cup strained braising liquid at least 8 hours or overnight</td><td rowspan="9" class="rg-op">day 2, slice into ¼-inch rounds; optional quick torch sear; drizzle generously with warmed braising sauce</td></tr>
   <tr><td colspan="2" class="rg-ing">1 tbsp neutral oil</td></tr>
   <tr><td colspan="2" class="rg-ing">1 cup sake</td><td rowspan="7" class="rg-op">combine in a heavy pot just large enough to hold the loin</td></tr>
   <tr><td colspan="2" class="rg-ing">1 cup soy sauce</td></tr>
@@ -53,16 +53,16 @@ steps:
 - 1 cup soy sauce
 - 2 cups water
 - ⅔ cup sugar
-- 2 tbsp mirin (added to original recipe; helps compensate for the lack of fat)
+- 2 tbsp mirin (added to original recipe for sweetness and gloss)
 
 ---
 
 ## Key Differences from Pork Belly Version
 
-- **Shorter braise time:** 45 to 60 minutes instead of 2 hours. Loin has no fat to render and will turn dry and chalky if overcooked.
-- **Target internal temp:** Pull at 145°F (63°C). Do not push higher.
+- **Shorter braise time:** 45 to 60 minutes instead of 2 hours. Loin is leaner than belly and can turn dry and chalky if overcooked.
+- **Target internal temp:** Reach 145°F (63°C), then rest at least 3 minutes before slicing or eating.
 - **Rolling is easier:** Loin is already a compact cylinder. Roll and tie as normal or skip rolling entirely since the shape holds itself.
-- **More forgiving on the rest:** The overnight marinade is even more important here since the loin needs the braising liquid to compensate for its lack of fat.
+- **Overnight marinade:** Rest the loin in the braising liquid for flavor.
 
 ---
 
@@ -83,7 +83,7 @@ steps:
 3. Combine sake, soy sauce, water, sugar, and mirin in a heavy-bottomed pot just large enough to hold the loin. Add negi and ginger.
 4. Transfer the seared loin to the pot. Bring to a boil over medium heat.
 5. Skim off any foam and scum. Reduce to low heat.
-6. Place an otoshibuta (drop lid) directly on the meat. Simmer on low for 45 to 60 minutes, turning every 15 minutes. Check internal temperature at 45 minutes. Pull at 145°F (63°C).
+6. Place an otoshibuta (drop lid) directly on the meat. Simmer on low for 45 to 60 minutes, turning every 15 minutes. Check internal temperature at 45 minutes. Remove from heat at 145°F (63°C) and rest at least 3 minutes before slicing or eating.
 7. Turn off heat and let cool slightly in the liquid.
 
 **Marinate overnight**
@@ -100,14 +100,14 @@ steps:
 ---
 
 ## Storage
-- **Fridge:** Up to 5 days (shorter than belly due to lower fat content)
-- **Freezer:** Up to 1 month. Defrost overnight in the fridge.
-- **Braising sauce:** Up to 1 month in the fridge.
+- **Fridge:** Up to 5 days (shorter than belly due to lower fat content) [Storage claim unverified; not independently validated.]
+- **Freezer:** Up to 1 month. Defrost overnight in the fridge. [Storage claim unverified; not independently validated.]
+- **Braising sauce:** Up to 1 month in the fridge. [Storage claim unverified; not independently validated.]
 
 ---
 
 ## Notes
-- Do not cook past 145°F. Loin has no fat to keep it moist and overcooks quickly.
-- The mirin addition helps replicate some of the sweetness and gloss that belly fat naturally provides.
+- Loin is lean and overcooks quickly; use a thermometer and the three-minute rest above.
+- Mirin adds sweetness and gloss to the sauce.
 - Serve with extra braising sauce drizzled on top. This is more important with loin than belly.
 - Scraps and ends work well in fried rice or chopped into ramen.

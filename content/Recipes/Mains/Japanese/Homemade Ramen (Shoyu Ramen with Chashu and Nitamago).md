@@ -12,39 +12,39 @@ difficulty: hard
 
 %%recipe-grid-spec
 steps:
-  op: "assemble bowl: dashi, tare, noodles; top with chashu, egg, shiitake, green onion, la-yu, nori"
+  op: 'assemble bowl: dashi, tare, noodles; top with chashu, egg, shiitake, green onion, la-yu, nori'
   of:
-    - op: "bring to a bare simmer; cool 2 min; steep mushrooms and kombu 5 min, bonito 5 min more; strain (save solids)"
+  - op: bring to a bare simmer; cool 2 min; steep mushrooms and kombu 5 min, bonito 5 min more; strain (save solids)
+    of:
+    - 8 cups low-sodium chicken broth
+    - 16 dried shiitake + 30 g kombu + 20 g bonito flakes
+  - op: simmer pork in tare, covered, on low about 1 hr 20 min; cool 20 min; strain, reserve liquid; slice pork
+    of:
+    - op: bring to a low simmer
       of:
-        - "8 cups low-sodium chicken broth"
-        - "16 dried shiitake + 30 g kombu + 20 g bonito flakes"
-    - op: "simmer pork in tare, covered, on low about 1 hr 20 min; cool 20 min; strain, reserve liquid; slice pork"
+      - 1 1/4 cups low-sodium soy sauce + 1 1/4 cups mirin + 1/2 cup sake + 1 1/2 cups water
+      - 1/4 cup granulated sugar + 2 tbsp brown sugar
+      - 2-inch piece ginger + 3 garlic cloves + 3 green onions
+    - op: blanch in 6 cups water; drain and rinse
       of:
-        - op: "bring to a low simmer"
-          of:
-            - "1 1/4 cups low-sodium soy sauce + 1 1/4 cups mirin + 1/2 cup sake + 1 1/2 cups water"
-            - "1/4 cup granulated sugar + 2 tbsp brown sugar"
-            - "2-inch piece ginger + 3 garlic cloves + 3 green onions"
-        - op: "blanch in 6 cups water; drain and rinse"
-          of:
-            - "1 lb skin-on pork belly, 2-inch strips"
-    - op: "marinate 4 to 12 hours in fridge, weighted with spent kombu"
+      - 1 lb skin-on pork belly, 2-inch strips
+  - op: marinate 4 to 12 hours in fridge, weighted with spent kombu
+    of:
+    - op: simmer 6 min; ice bath, crack, ice bath 10 min; peel
       of:
-        - op: "simmer 6 min; ice bath, crack, ice bath 10 min; peel"
-          of:
-            - "4 cold large eggs"
-        - "2 1/2 cups reserved chashu-tare liquid"
-    - op: "barely simmer garlic in oil 15 min; off heat stir in chili, rest 2 min, add sesame"
-      of:
-        - "8 garlic cloves, sliced + 1/2 cup canola oil"
-        - "1 tbsp ground chili + 2 tsp sesame seeds"
-    - op: "boil about 1 min until al dente; drain"
-      of:
-        - "4 oz fresh ramen noodles"
-    - op: "warm 1 min at a bare simmer (per bowl)"
-      of:
-        - "1 1/2 cups chicken dashi + 2 reserved shiitake, sliced"
-    - "3 tbsp tare + 2 slices chashu + 1 nitamago, halved + 1 green onion, sliced + 2 tsp la-yu + nori"
+      - 4 cold large eggs
+    - 2 1/2 cups reserved chashu-tare liquid
+  - op: barely simmer garlic in oil 15 min; off heat stir in chili, rest 2 min, add sesame; refrigerate unused la-yu promptly and discard after 4 days
+    of:
+    - 8 garlic cloves, sliced + 1/2 cup canola oil
+    - 1 tbsp ground chili + 2 tsp sesame seeds
+  - op: boil about 1 min until al dente; drain
+    of:
+    - 4 oz fresh ramen noodles
+  - op: warm 1 min at a bare simmer (per bowl)
+    of:
+    - 1 1/2 cups chicken dashi + 2 reserved shiitake, sliced
+  - 3 tbsp tare + 2 slices chashu + 1 nitamago, halved + 1 green onion, sliced + 2 tsp la-yu + nori
 %%
 
 <table class="recipe-grid">
@@ -56,7 +56,7 @@ steps:
   <tr><td class="rg-ing">1 lb skin-on pork belly, 2-inch strips</td><td class="rg-op">blanch in 6 cups water; drain and rinse</td></tr>
   <tr><td class="rg-ing">4 cold large eggs</td><td class="rg-op">simmer 6 min; ice bath, crack, ice bath 10 min; peel</td><td rowspan="2" class="rg-op">marinate 4 to 12 hours in fridge, weighted with spent kombu</td></tr>
   <tr><td colspan="2" class="rg-ing">2 1/2 cups reserved chashu-tare liquid</td></tr>
-  <tr><td colspan="2" class="rg-ing">8 garlic cloves, sliced + 1/2 cup canola oil</td><td rowspan="2" class="rg-op">barely simmer garlic in oil 15 min; off heat stir in chili, rest 2 min, add sesame</td></tr>
+  <tr><td colspan="2" class="rg-ing">8 garlic cloves, sliced + 1/2 cup canola oil</td><td rowspan="2" class="rg-op">barely simmer garlic in oil 15 min; off heat stir in chili, rest 2 min, add sesame; refrigerate unused la-yu promptly and discard after 4 days</td></tr>
   <tr><td colspan="2" class="rg-ing">1 tbsp ground chili + 2 tsp sesame seeds</td></tr>
   <tr><td colspan="2" class="rg-ing">4 oz fresh ramen noodles</td><td class="rg-op">boil about 1 min until al dente; drain</td></tr>
   <tr><td colspan="2" class="rg-ing">1 1/2 cups chicken dashi + 2 reserved shiitake, sliced</td><td class="rg-op">warm 1 min at a bare simmer (per bowl)</td></tr>
@@ -132,5 +132,5 @@ steps:
 ## Notes
 
 - Dashi keeps chilled up to 1 week.
-- La-yu keeps refrigerated in a closed container up to 2 weeks once fully cool.
+- Refrigerate the homemade garlic la-yu promptly in a closed container and discard it after 4 days. See [CDC guidance for homemade garlic and herb oils](https://www.cdc.gov/botulism/prevention/).
 - The serving quantities are per bowl.

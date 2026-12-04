@@ -59,4 +59,4 @@ steps:
 - Crystalline honey dissolves more slowly than liquid. Whisk thoroughly or warm the marinade gently to help it incorporate.
 - Chili crisp varies significantly by brand in heat and flavor. Adjust to taste.
 - Eggs will continue to darken and absorb flavor the longer they sit. Beyond 24 hours they can become quite salty.
-- The marinade can be reused once for a second batch. Strain and refrigerate between uses.
+- The marinade can be reused once for a second batch. Strain and refrigerate between uses. [Storage claim unverified; not independently validated.]
